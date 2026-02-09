@@ -1,6 +1,7 @@
 //===================================== DARK THEME =========================
 
 document.addEventListener("DOMContentLoaded", function () {
+    // Theme Logic
     const themeButton = document.getElementById("theme-button");
     const themeSound = document.getElementById("theme-sound");
     const darkTheme = "dark-theme";
@@ -25,26 +26,23 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     // Toggle theme on button click
-    themeButton.addEventListener("click", () => {
-        document.body.classList.toggle(darkTheme);
-        themeButton.classList.toggle(iconTheme);
-        console.log("Theme color is changed");
+    if (themeButton) {
+        themeButton.addEventListener("click", () => {
+            document.body.classList.toggle(darkTheme);
+            themeButton.classList.toggle(iconTheme);
 
-        // Play the toggle sound
-        if (themeSound) {
-            themeSound.currentTime = 0;
-            themeSound.play().catch(err => console.error("Audio playback failed:", err));
-            console.log("Sound effect works");
-        }
+            // Play the toggle sound
+            if (themeSound) {
+                themeSound.currentTime = 0;
+                themeSound.play().catch(err => console.error("Audio playback failed:", err));
+            }
 
-        localStorage.setItem("selected-theme", getCurrentTheme());
-        localStorage.setItem("selected-icon", getCurrentIcon());
-    });
-});
+            localStorage.setItem("selected-theme", getCurrentTheme());
+            localStorage.setItem("selected-icon", getCurrentIcon());
+        });
+    }
 
-//===================================== Open bottom menu =========================
-
-document.addEventListener("DOMContentLoaded", function () {
+    //===================================== Open bottom menu =========================
     const navMenu = document.getElementById("nav-menu");
     const navToggle = document.getElementById("nav-toggle");
     const navClose = document.getElementById("nav-close");
@@ -53,104 +51,103 @@ document.addEventListener("DOMContentLoaded", function () {
     if (navToggle) {
         navToggle.addEventListener("click", () => {
             navMenu.classList.add("show-menu");
-            console.log("Bottom menu opened");
         });
     }
 
     if (navClose) {
         navClose.addEventListener("click", () => {
             navMenu.classList.remove("show-menu");
-            console.log("Bottom menu closed by clicking on X button");
         });
     }
 
     navLinks.forEach(link => link.addEventListener("click", () => {
         navMenu.classList.remove("show-menu");
-        console.log("Bottom menu closed by clicking on a link");
     }));
 
     document.addEventListener("click", (event) => {
-        if (navMenu.classList.contains("show-menu") && !navMenu.contains(event.target) && !navToggle.contains(event.target)) {
+        if (navMenu && navMenu.classList.contains("show-menu") && !navMenu.contains(event.target) && !navToggle.contains(event.target)) {
             navMenu.classList.remove("show-menu");
-            console.log("Bottom menu closed by clicking outside");
         }
     });
+
+    //===================================== Typewriter Effect =========================
+    const typewriterElement = document.getElementById("typewriter");
+    if (typewriterElement) {
+        new Typewriter("#typewriter", {
+            strings: [
+                "Boris Sionov",
+                "Senior QA Engineer",
+                "AI Automation Specialist",
+                "CTV & OTT Expert",
+                "E2E Testing Strategist",
+                "System Integration Engineer"
+            ],
+            autoStart: true,
+            loop: true,
+            cursor: "|"
+        });
+    }
+
+    //===================================== Portfolio Swiper =========================
+    if (document.querySelector(".blog-slider")) {
+        new Swiper(".blog-slider", {
+            spaceBetween: 30,
+            effect: 'fade',
+            loop: true,
+            mousewheel: {
+                invert: false,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            pagination: {
+                el: ".blog-slider__pagination",
+                clickable: true,
+            },
+            keyboard: true,
+        });
+    }
 });
-
-//===================================== Typewriter Effect =========================
-
-document.addEventListener("DOMContentLoaded", function () {
-    new Typewriter("#typewriter", {
-        strings: ["Boris Sionov", "Father", "Automation Engineer", "OTT Tester", "Mobile and Web Tester", "SW & HW Integration Tester"],
-        autoStart: true,
-        loop: true,
-        cursor: "|"
-    });
-});
-
-
-//===================================== Portfolio Swiper =========================
-
-var swiper = new Swiper(".blog-slider", {
-    spaceBetween: 30,
-    effect: 'fade',
-    loop: true,
-    mousewheel:{
-        invert: false,
-    },
-    navigation: {
-      nextEl: ".swiper-button-next",
-      prevEl: ".swiper-button-prev",
-    },
-    pagination: {
-      el: ".blog-slider__pagination",
-      clickable: true,
-    },
-    // mousewheel: true,
-    keyboard: true,
-  });
-
-
-//===================================== Whatsapp link =========================
-function openWhatsApp() {
-    window.open("https://wa.me/972525927886", "_blank");
-    console.log("");
-  }
 
 
 //===================================== SCROLL UP =========================
-function scrollUp(){
+function scrollUp() {
     const scrollup = document.getElementById('scroll-up');
-    // When the scroll higher than 560 viewpoint /height , then the scroll up icon showld appear and on clicking should reach top of the page
-    if(this.scrollY >= 560) {
-        scrollup.classList.add('show-scroll');
-    }
-    else {
-        scrollup.classList.remove('show-scroll')
+    // When the scroll is higher than 560 viewport height, add the show-scroll class to the a tag with the scroll-top class
+    if (scrollup) {
+        if (window.scrollY >= 560) {
+            scrollup.classList.add('show-scroll');
+        } else {
+            scrollup.classList.remove('show-scroll');
+        }
     }
 }
-window.addEventListener('scroll', scrollUp)
+window.addEventListener('scroll', scrollUp);
 
 //===================================== SCROLL SECTION ACTIVE HIGHLIGHT =========================
 
-const sections = document.querySelectorAll('section[id]')
+const sections = document.querySelectorAll('section[id]');
 
 function scrollActive() {
-    const scrollY = window.pageYOffset
+    const scrollY = window.scrollY;
 
     sections.forEach(current => {
-        const sectionHeight = current.offsetHeight
+        const sectionHeight = current.offsetHeight;
         const sectionTop = current.offsetTop - 50;
-        sectionId = current.getAttribute('id')
+        const sectionId = current.getAttribute('id');
 
-        if(scrollY > sectionTop && scrollY <= sectionTop + sectionHeight){
-            document.querySelector('.nav__menu a[href*=' + sectionId + ']').classList.add('active-link')
-        }else{
-            document.querySelector('.nav__menu a[href*=' + sectionId + ']').classList.remove('active-link')
+        const navLink = document.querySelector('.nav__menu a[href*=' + sectionId + ']');
+        if (navLink) {
+            if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                navLink.classList.add('active-link');
+            } else {
+                navLink.classList.remove('active-link');
+            }
         }
-    })
+    });
 }
-window.addEventListener('scroll', scrollActive)
+window.addEventListener('scroll', scrollActive);
 
 
 
