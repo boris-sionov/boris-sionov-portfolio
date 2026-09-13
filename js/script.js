@@ -1,46 +1,178 @@
+/* ============================================================
+   BORIS SIONOV PORTFOLIO — script.js
+   ============================================================ */
 
-//===================================== MENU SHOW Y HIDDEN =========================
-const navMenu = document.getElementById('nav-menu')
-const navToggle = document.getElementById('nav-toggle')
-const navClose = document.getElementById('nav-close')
+// ── 1. STICKY HEADER ───────────────────────────────────────
+const header = document.getElementById('header');
 
-// ================  MENU SHOW  =============
-/*  Validate if the constant exists */
-if(navToggle){
-    navToggle.addEventListener('click', () => {
-        navMenu.classList.add('show-menu')
-    })
-} 
+function handleScroll() {
+  if (!header) return;
 
-// ================  MENU HIDE  =============
-/*  Validate if the constant exists */
-if(navClose){
-    navClose.addEventListener('click', () => {
-        navMenu.classList.remove('show-menu')
-    })
-} 
+  if (window.scrollY > 20) {
+    header.classList.add('scrolled');
+  } else {
+    header.classList.remove('scrolled');
+  }
+}
+window.addEventListener('scroll', handleScroll, { passive: true });
+handleScroll(); // run on load
 
-console.log("MENU Y SETTING WORKING!")
-//===================================== REMOVE MENU PRORFILE =========================
-const navLink = document.querySelectorAll('.nav__link')
 
-function linkAction(){
-    const navMenu = document.getElementById('nav-menu')
-    // when we click on nav__links, we remove the show menu
-    navMenu.classList.remove('show-menu')
+// ── 2. LIGHT / DARK MODE TOGGLE ─────────────────────────────
+const themeToggle = document.getElementById('theme-toggle');
+
+// Apply saved preference (the portfolio defaults to dark)
+if (localStorage.getItem('theme') === 'light') {
+  document.body.classList.add('light-mode');
 }
 
-navLink.forEach(n => n.addEventListener('click', linkAction))
-console.log("Remove menu profile is working!")
+if (themeToggle) {
+  themeToggle.addEventListener('click', () => {
+    document.body.classList.toggle('light-mode');
+    const isLight = document.body.classList.contains('light-mode');
+    localStorage.setItem('theme', isLight ? 'light' : 'dark');
+  });
+}
 
 
-//===================================== Typewriter Effect =========================
+// ── 3. MOBILE HAMBURGER MENU ────────────────────────────────
+const navToggle = document.getElementById('nav-toggle');
+const navList   = document.getElementById('nav-list');
+
+// Keep proof of work high on the page: Home → About → Portfolio.
+const aboutSection = document.getElementById('about');
+const portfolioSection = document.getElementById('portfolio');
+if (aboutSection && portfolioSection) {
+  aboutSection.after(portfolioSection);
+  const portfolioNavItem = document.querySelector('.nav__link[href="#portfolio"]')?.parentElement;
+  const aboutNavItem = document.querySelector('.nav__link[href="#about"]')?.parentElement;
+  if (portfolioNavItem && aboutNavItem) aboutNavItem.after(portfolioNavItem);
+  if (location.hash === '#portfolio') window.addEventListener('load', () => portfolioSection.scrollIntoView());
+}
+
+if (navToggle && navList) {
+  navToggle.addEventListener('click', () => {
+    const isOpen = navList.classList.toggle('open');
+    navToggle.classList.toggle('open', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+
+  // Close menu when a link is clicked
+  navList.querySelectorAll('.nav__link').forEach(link => {
+    link.addEventListener('click', () => {
+      navList.classList.remove('open');
+      navToggle.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  });
+}
 
 
-new Typewriter('#typewriter', {
-  strings: ['Boris Sionov', 'Father','Automaion-Engineer', 'OTT Tester', 'Mobile and Web Tester', 'SW & HW Integration Tester'],
-  autoStart: true,
-  loop: true,
-  cursor: "|"
+// ── 3. ACTIVE NAV LINK ON SCROLL ────────────────────────────
+const sections  = document.querySelectorAll('section[id]');
+const navLinks  = document.querySelectorAll('.nav__link');
+
+if (sections.length && navLinks.length) {
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.id;
+        navLinks.forEach(link => {
+          link.classList.toggle(
+            'active-link',
+            link.getAttribute('href') === `#${id}`
+          );
+        });
+      }
+    });
+  }, { rootMargin: '-40% 0px -55% 0px' });
+
+  sections.forEach(s => sectionObserver.observe(s));
+}
+
+
+// ── 4. SCROLL-TO-TOP BUTTON ──────────────────────────────────
+const scrollTopBtn = document.getElementById('scroll-top');
+
+if (scrollTopBtn) {
+  window.addEventListener('scroll', () => {
+    scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+  }, { passive: true });
+
+  scrollTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}
+
+// ── 5. PROJECT CAROUSEL ─────────────────────────────────────
+const projectGrid = document.querySelector('.portfolio__grid');
+const mobileAutomationProject = document.getElementById('project-mobile-automation');
+const qaToolProject = document.getElementById('project-qa-tool');
+const qaDashboardProject = document.getElementById('project-qa-dashboard');
+if (projectGrid && mobileAutomationProject && qaToolProject && qaDashboardProject) {
+  projectGrid.prepend(mobileAutomationProject);
+  mobileAutomationProject.after(qaToolProject);
+  qaToolProject.after(qaDashboardProject);
+}
+const projectSlides = [...document.querySelectorAll('.project__case')];
+const projectDots = document.getElementById('portfolio-dots');
+const projectCarousel = document.querySelector('.portfolio__carousel');
+let currentProject = 0;
+let projectTimer;
+
+function showProject(index) {
+  currentProject = (index + projectSlides.length) % projectSlides.length;
+  projectSlides.forEach((slide, i) => {
+    const active = i === currentProject;
+    slide.classList.toggle('is-active', active);
+    slide.setAttribute('aria-hidden', String(!active));
+  });
+  projectDots?.querySelectorAll('button').forEach((dot, i) => {
+    dot.classList.toggle('is-active', i === currentProject);
+    dot.setAttribute('aria-current', i === currentProject ? 'true' : 'false');
+  });
+}
+
+function startProjectTimer() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  clearInterval(projectTimer);
+  projectTimer = setInterval(() => showProject(currentProject + 1), 5500);
+}
+
+if (projectSlides.length && projectDots) {
+  projectSlides.forEach((slide, i) => {
+    const dot = document.createElement('button');
+    dot.type = 'button';
+    dot.setAttribute('aria-label', `Show project ${i + 1}`);
+    dot.addEventListener('click', () => { showProject(i); startProjectTimer(); });
+    projectDots.append(dot);
+  });
+  document.getElementById('portfolio-prev')?.addEventListener('click', () => { showProject(currentProject - 1); startProjectTimer(); });
+  document.getElementById('portfolio-next')?.addEventListener('click', () => { showProject(currentProject + 1); startProjectTimer(); });
+  projectCarousel?.addEventListener('mouseenter', () => clearInterval(projectTimer));
+  projectCarousel?.addEventListener('mouseleave', startProjectTimer);
+  projectCarousel?.addEventListener('focusin', () => clearInterval(projectTimer));
+  projectCarousel?.addEventListener('focusout', startProjectTimer);
+  showProject(0);
+  startProjectTimer();
+}
+
+// ── 6. EXPANDABLE EXPERIENCE CARDS ─────────────────────────
+document.querySelectorAll('.timeline__card').forEach(card => {
+  card.tabIndex = 0;
+  card.setAttribute('role', 'button');
+  card.setAttribute('aria-expanded', 'false');
+
+  const toggleCard = () => {
+    const expanded = card.classList.toggle('is-expanded');
+    card.setAttribute('aria-expanded', String(expanded));
+  };
+
+  card.addEventListener('click', toggleCard);
+  card.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      toggleCard();
+    }
+  });
 });
-console.log("Typewriter effect is working!")

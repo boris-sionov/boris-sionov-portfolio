@@ -1,223 +1,560 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boris Sionov | Senior QA Engineer</title>
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="img//bs.png">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
 
-    <!-- FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Maven+Pro:wght@400;500;600&family=Poppins:wght@200;300;400;600;800&family=Roboto&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
-    
-    <!-- ICONS -->
-    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css?v=20260913d">
+</head>
+<body>
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <!-- ==================== HEADER ==================== -->
+  <header id="header" class="header">
+    <nav class="nav container">
+      <a href="#home" class="nav__logo" aria-label="Boris Sionov, QA Lead and Automation Engineer, home"><span class="nav__name">Boris Sionov</span><span class="nav__role">QA Lead &amp; Automation Engineer</span></a>
 
-    <!-- Argon CSS -->
-    <link type="text/css" href="css/argon-design-system.min.css" rel="stylesheet">
+      <ul class="nav__list" id="nav-list">
+        <li><a href="#home"          class="nav__link active-link">Home</a></li>
+        <li><a href="#about"         class="nav__link">About</a></li>
+        <li><a href="#skills"        class="nav__link">Skills</a></li>
+        <li><a href="#qualification" class="nav__link">Experience</a></li>
+        <li><a href="#portfolio"     class="nav__link">Portfolio</a></li>
+        <li><a href="#contact"       class="nav__link">Contact</a></li>
+      </ul>
 
-    <!-- Link Swiper's CSS -->
-    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
+        <i class="uil uil-sun theme-toggle__icon--light"></i>
+        <i class="uil uil-moon theme-toggle__icon--dark"></i>
+      </button>
 
-    <!-- Personal Styling -->
-    <link rel="stylesheet" href="css/style.css">
-    
-    <title>Boris Sionov</title>
-  </head>
-  <body>
-    <!-- ------------- HEADER -------------------- -->
-    <header class="header" id="header">
-      <nav class="nav container navbar-expand-lg">
-        <a href="#" class="nav__logo navbar-brand ml-3">
-          <div>Boris Sionov</div>
-        </a>
-                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-default" aria-controls="navbar-default" aria-expanded="false" aria-label="Toggle navigation">
-        </button>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
 
-            <div class="nav__menu" id="nav-menu">
-                <ul class="nav__list grid">
-                <li class="nav__item">
-                    <a href="#home" class="nav__link">
-                    <i class="uil uil-estate nav__icon"></i>Home
-                    </a>
-                </li>
+  <!-- ==================== HERO ==================== -->
+  <section id="home" class="hero">
+    <div class="hero__glow hero__glow--1"></div>
+    <div class="hero__glow hero__glow--2"></div>
 
-                    <li class="nav__item">
-                        <a href="#about" class="nav__link">
-                            <i class="uil uil-user nav__icon"></i>About
-                        </a>
-                    </li>
+    <div class="container hero__container">
+      <div class="hero__text">
+        <h1 class="hero__name">Boris Sionov</h1>
 
-                    <li class="nav__item">
-                        <a href="#skills" class="nav__link">
-                            <i class="uil uil-file nav__icon"></i>Skills
-                        </a>
-                    </li>
+        <p class="hero__meta">Senior QA Engineer · Israel</p>
+        <div class="hero__proofline">
+          <span>Product Quality · Test Automation · Cross-Platform QA</span>
+          <span class="hero__signoff">Release ready</span>
+        </div>
 
-                    <li class="nav__item">
-                        <a href="#qualification" class="nav__link">
-                            <i class="uil uil-diary nav__icon"></i>Qualification
-                        </a>
-                    </li>
+        <p class="hero__desc">
+          I own product quality end to end—from early feature planning and risk analysis
+          to hands-on testing, automation, and release validation across software,
+          embedded systems, and hardware-software products.
+        </p>
 
-                    <li class="nav__item">
-                        <a href="#portfolio" class="nav__link">
-                            <i class="uil uil-scenery nav__icon"></i>Portfolio
-                        </a>
-                    </li>
-
-                    <li class="nav__item">
-                        <a href="#contact" class="nav__link">
-                            <i class="uil uil-message nav__icon"></i>Contact Us
-                        </a>
-                    </li>
-                </ul>
-                <i class="uil uil-times nav__close" id="nav-close"></i>
-            </div>
-            <div class="nav__btns">
-
-                <!-- Hamburger button on small devices-->
-                <div class="nav__toggle" id="nav-toggle">
-                    <i class="uil uil-bars"></i>
-                </div>
-            </div>
-
-      </nav>
-    </header>
-
-    <!-- ------------- Home -------------------- -->
-    <section class="home section" id="home">
-      <div class="home__container container grid">
-
-          <div class="home__content grid">
-              <div class="home__social">
-                  <a href="https://www.linkedin.com/in/boris-sionov/" target="_blank" class="home__social-icon" id="myLinkedIn">
-                      <i class="uil uil-linkedin-alt"></i>
-                  </a>
-
-                  <a href="https://github.com/boris-sionov" target="_blank" class="home__social-icon" id="myGithub">
-                      <i class="uil uil-github-alt"></i>
-                  </a>
-                  
-              </div>
-          </div>
-
-          <!-- Profile Picture -->
-          <div class="home__image">
-              <img src="img//your-image.png" alt="Your Name">
-          </div>
-
-          <div class="home__data">
-              <small class="home__welcome s-color"> Welcome to my Portfolio Website! </small>
-              <h1 class="home__title"> Hey I'm </h1>
-              <div class="home__image home__image--secondary">
-                  <img src="img//your-image.png" alt="Your Name">
-              </div>
-              <div id="typewriter"></div>
-              <h3 class="home__subtitle" id="home-bio">An Automation engineer and manual QA Tester </h3>
-              <a href="#contact" class="button button--flex">
-                  Contact Me <i class="uil uil-message button__icon"></i>
-              </a>
-          </div>
-
-      </div>
-
-      <div class="home__scroll">
-          <a href="#about" class="home__scroll-button button--flex">
-              <i class="uil uil-mouse-alt home__scroll-mouse"></i>
-              <!-- <span class="home__scroll-name"> Scroll Down </span>
-              <i class="uil uil-arrow-down home__scroll-arrow"></i> -->
+        <div class="hero__buttons">
+          <a href="#contact" class="btn btn--primary">
+            Start a conversation <i class="uil uil-message"></i>
           </a>
+          <a href="#portfolio" class="btn btn--outline">
+            Inspect selected work <i class="uil uil-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="hero__socials">
+          <a href="https://www.linkedin.com/in/boris-sionov/" target="_blank" rel="noopener" class="hero__social" aria-label="LinkedIn">
+            <i class="uil uil-linkedin-alt"></i>
+          </a>
+          <a href="https://github.com/boris-sionov" target="_blank" rel="noopener" class="hero__social" aria-label="GitHub">
+            <i class="uil uil-github-alt"></i>
+          </a>
+        </div>
       </div>
+
+      <div class="hero__image" aria-label="Professional profile and quality coverage">
+        <div class="hero__img-ring">
+          <img src="img/boris-sionov.png" alt="Portrait of Boris Sionov" class="hero__img">
+          <span class="hero__status">Available in Israel</span>
+        </div>
+        <div class="hero__matrix">
+          <p>Quality coverage</p>
+          <span>Web</span><span>Mobile</span><span>Smart TV</span>
+          <span>Embedded</span><span>API</span><span>Hardware</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Scroll down">
+      <i class="uil uil-angle-double-down"></i>
+    </a>
   </section>
 
-      <!-- About Me -->
-      <section class="about section" id="about">
-        <h1 class="section_title">About Me</h1>
-      </section>
-
-      <!-- Skills -->
-      <section class="skills section" id="skills">
-        <h1 class="section_title">Skills</h1>
-      </section>
-
-      <!-- Qualification -->
-      <section class="qualification section" id="qualification">
-        <h1 class="section_title">Qualification</h1>
-      </section>
-
-      <!-- Portfolio -->
-      <section class="portfolio section" id="portfolio">
-        <h1 class="section_title">Portfolio</h1>
-      </section>
-
-      <!-- Contact Me -->
-      <section class="contact section" id="contact">
-        <h1 class="section_title">Contact</h1>
-      </section>
-    </main>
-
-<!-- ------------- FOOTER -------------------->
-<footer class="footer">
-  <div class="footer__bg">
-      <div class="footer__container container grid">
-
-          <div>
-              <h1 class="footer__title"> Boris Sionov </h1>
-              <span class="footer__subtitle"> Automation and Manual QA Engineer</span>
-          </div>
-
-          <ul class="footer__links">
-              <li>
-                  <a href="#about" class="footer__link"> About Me</a>
-              </li>
-
-              <li>
-                  <a href="#portfolio" class="footer__link"> My Portfolio</a>
-              </li>
-
-              <li>
-                  <a href="#contact" class="footer__link"> Contact Me</a>
-              </li>
-          </ul>
-
-          <div class="footer__socials">
-              <a href="https://www.linkedin.com/in/boris-sionov/" target="_blank" class="footer__social" id="myLinkedIn">
-                  <i class="uil uil-linkedin-alt"></i>
-              </a>
-              <a href="https://github.com/boris-sionov" target="_blank" class="footer__social" id="myGithub">
-                  <i class="uil uil-github-alt"></i>
-              </a>
-          </div>
+  <!-- ==================== ABOUT ==================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <h2 class="section__title">Quality, from the first question to release.</h2>
       </div>
 
-      <p class="footer__copy">&#169; BS. All rights reserved</p>
-  </div>
-</footer>
+      <div class="about__grid">
+        <aside class="about__method" aria-label="Boris's quality operating loop">
+          <h3>How quality moves.</h3>
+          <ol>
+            <li><span>Frame risk</span><p>Review requirements early with Product, Design, and Engineering.</p></li>
+            <li><span>Explore behavior</span><p>Test real user journeys, edge cases, and connected-device failures.</p></li>
+            <li><span>Automate coverage</span><p>Build reusable cross-platform checks for the paths that matter.</p></li>
+            <li><span>Validate release</span><p>Turn evidence into clear coverage and pass/fail decisions.</p></li>
+          </ol>
+          <strong>Own the loop end to end.</strong>
+        </aside>
 
+        <div class="about__content" data-aos="fade-left" data-aos-delay="150">
+          <p class="about__text">
+            Senior QA Engineer with 10+ years of experience across software, embedded systems,
+            and hardware-software products. I work with Product, Design, and Engineering early,
+            identifying risks, edge cases, and usability issues before they become release problems.
+          </p>
+          <p class="about__text">
+            I combine hands-on exploratory and risk-based testing with cross-platform automation
+            using Python, pytest, Appium, and Playwright. I also build internal QA tools and
+            AI-assisted workflows that make test design and bug reporting faster and more useful.
+          </p>
 
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-num">10+</span>
+              <span class="about__stat-label">Years Experience</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num">7+</span>
+              <span class="about__stat-label">QA &amp; Automation Projects</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num">3</span>
+              <span class="about__stat-label">Spoken Languages</span>
+            </div>
+          </div>
 
-        <!-- Core -->
-        <script src="js/core/jquery.min.js"></script>
-        <script src="js/core/popper.min.js"></script>
-        <script src="js/core/bootstrap.min.js"></script>
-    
-        <!-- Argon JS -->
-        <script src="js/argon-design-system.js"></script>
-    
-        <!--  Typewriter CSS Effect -->
-        <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
-        
-        <!-- Swiper JS -->
-        <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
-    
-        <!-- Self Script -->
-        <script src="js/script.js"></script>
-  </body>
+          <div class="about__details">
+            <div class="about__detail">
+              <i class="uil uil-map-marker"></i>
+              <span>Israel</span>
+            </div>
+            <div class="about__detail">
+              <i class="uil uil-graduation-cap"></i>
+              <span>Product Quality Ownership</span>
+            </div>
+            <div class="about__detail">
+              <i class="uil uil-atom"></i>
+              <span>AI-Assisted QA</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn--primary">
+            Let's Talk <i class="uil uil-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section id="skills" class="section section--alt">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <h2 class="section__title">A practical quality toolkit.</h2>
+      </div>
+
+      <div class="skills__grid">
+        <div class="skill__card" data-aos="fade-up" data-aos-delay="0">
+          <div class="skill__icon"><i class="uil uil-robot"></i></div>
+          <h3 class="skill__title">Automation &amp; Programming</h3>
+          <div class="skill__tags">
+            <span>Python</span>
+            <span>PyTest</span>
+            <span>Playwright</span>
+            <span>Selenium</span>
+            <span>Appium</span>
+            <span>Allure</span>
+            <span>Java</span>
+          </div>
+        </div>
+
+        <div class="skill__card" data-aos="fade-up" data-aos-delay="80">
+          <div class="skill__icon"><i class="uil uil-atom"></i></div>
+          <h3 class="skill__title">AI-Assisted QA</h3>
+          <div class="skill__tags">
+            <span>Claude Code</span>
+            <span>Codex</span>
+            <span>Prompt Engineering</span>
+            <span>Test Design</span>
+            <span>Bug Reporting</span>
+            <span>QA Tool Development</span>
+          </div>
+        </div>
+
+        <div class="skill__card" data-aos="fade-up" data-aos-delay="160">
+          <div class="skill__icon"><i class="uil uil-mobile-android"></i></div>
+          <h3 class="skill__title">Platforms</h3>
+          <div class="skill__tags">
+            <span>Embedded Systems</span>
+            <span>Smart TV</span>
+            <span>Android TV</span>
+            <span>Apple TV</span>
+            <span>Samsung Tizen</span>
+            <span>LG webOS</span>
+            <span>iOS / Android</span>
+            <span>Linux</span>
+          </div>
+        </div>
+
+        <div class="skill__card" data-aos="fade-up" data-aos-delay="240">
+          <div class="skill__icon"><i class="uil uil-server-network"></i></div>
+          <h3 class="skill__title">Testing Expertise</h3>
+          <div class="skill__tags">
+            <span>E2E Testing</span>
+            <span>Regression</span>
+            <span>Sanity</span>
+            <span>Integration</span>
+            <span>UAT</span>
+            <span>Risk-Based Testing</span>
+            <span>Exploratory</span>
+            <span>API Testing</span>
+            <span>Backend Validation</span>
+            <span>SQL</span>
+          </div>
+        </div>
+
+        <div class="skill__card" data-aos="fade-up" data-aos-delay="320">
+          <div class="skill__icon"><i class="uil uil-wrench"></i></div>
+          <h3 class="skill__title">Tools</h3>
+          <div class="skill__tags">
+            <span>Git / GitHub Actions</span>
+            <span>Postman</span>
+            <span>Charles Proxy</span>
+            <span>Fiddler</span>
+            <span>Jira</span>
+            <span>TestRail</span>
+            <span>Azure DevOps</span>
+            <span>Kibana</span>
+          </div>
+        </div>
+
+        <div class="skill__card" data-aos="fade-up" data-aos-delay="400">
+          <div class="skill__icon"><i class="uil uil-clipboard-notes"></i></div>
+          <h3 class="skill__title">Methodologies</h3>
+          <div class="skill__tags">
+            <span>Test Strategy</span>
+            <span>Test Planning</span>
+            <span>Coverage Design</span>
+            <span>Release Validation</span>
+            <span>Mentoring</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== QUALIFICATION ==================== -->
+  <section id="qualification" class="section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <h2 class="section__title">Experience built across complex systems.</h2>
+      </div>
+
+      <div class="qual__columns">
+
+      <!-- Work Timeline -->
+      <div class="qual__col">
+        <h3 class="qual__col-title"><i class="uil uil-briefcase-alt"></i> Work Experience</h3>
+        <div class="timeline">
+
+          <div class="timeline__item" data-aos="fade-up">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> Jul 2023 – Present</span>
+                <span class="timeline__location"><i class="uil uil-map-marker"></i> Israel</span>
+              </div>
+              <h3 class="timeline__role">QA Lead</h3>
+              <span class="timeline__company">FreeTV</span>
+              <ul class="timeline__list">
+                <li>Own QA end to end for a multi-platform OTT product across web, mobile, tablet, and Smart TV</li>
+                <li>Define test approach and coverage with Product, Design, and Development from early feature planning</li>
+                <li>Author and maintain thousands of manual test cases in Testomat.io across Smart TV, Apple TV, Android TV, mobile, and web</li>
+                <li>Build cross-platform automation with Python, pytest, Appium, shared logic, and Allure reporting</li>
+                <li>Build internal tools for Samsung Tizen, LG webOS, and Android TV testing workflows</li>
+                <li>Increased test coverage by more than 30% by redesigning and expanding the test suite</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item" data-aos="fade-up" data-aos-delay="80">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> May 2022 – Jul 2023</span>
+                <span class="timeline__location"><i class="uil uil-map-marker"></i> Israel</span>
+              </div>
+              <h3 class="timeline__role">Senior QA Engineer</h3>
+              <span class="timeline__company">Neuroderm</span>
+              <ul class="timeline__list">
+                <li>Tested a regulated, safety-critical medical device combining embedded software, hardware, Android, and Bluetooth</li>
+                <li>Executed risk-based testing for treatment flows, failure handling, and recovery scenarios</li>
+                <li>Built a mobile automation framework from scratch using Java and Appium</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item" data-aos="fade-up" data-aos-delay="160">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> Nov 2020 – May 2022</span>
+                <span class="timeline__location"><i class="uil uil-map-marker"></i> Israel</span>
+              </div>
+              <h3 class="timeline__role">Senior QA Engineer</h3>
+              <span class="timeline__company">Kaltura</span>
+              <ul class="timeline__list">
+                <li>Tested a large-scale OTT platform across web, Smart TV, Android TV, Apple TV, iOS, Android, and tablets</li>
+                <li>Designed test coverage for new features and cross-platform user flows</li>
+                <li>Collaborated with Product and Engineering teams in Israel and Europe</li>
+                <li>Mentored and onboarded new QA engineers</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item" data-aos="fade-up" data-aos-delay="240">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> Apr 2016 – Nov 2020</span>
+                <span class="timeline__location"><i class="uil uil-map-marker"></i> Israel</span>
+              </div>
+              <h3 class="timeline__role">QA Engineer &amp; System Integration Engineer</h3>
+              <span class="timeline__company">Highcon</span>
+              <ul class="timeline__list">
+                <li>Tested complex software, hardware, and client-server systems through functional, regression, integration, and UAT testing</li>
+                <li>Integrated and validated electromechanical systems during customer deployments in Israel and internationally</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item" data-aos="fade-up" data-aos-delay="320">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> Jan 2013 – Apr 2016</span>
+              </div>
+              <h3 class="timeline__role">System Integration Engineer</h3>
+              <span class="timeline__company">HP – Indigo</span>
+              <ul class="timeline__list">
+                <li>Performed full-system and print-quality validation of industrial digital printing systems before shipment</li>
+                <li>Installed, configured, and troubleshot systems at customer sites in Israel and internationally</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Education Timeline -->
+      <div class="qual__col">
+        <h3 class="qual__col-title"><i class="uil uil-graduation-cap"></i> Education</h3>
+        <div class="timeline">
+
+          <div class="timeline__item" data-aos="fade-up">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> 2025</span>
+              </div>
+              <h3 class="timeline__role">AI Toolbox Course</h3>
+              <span class="timeline__company">Atid College</span>
+              <ul class="timeline__list">
+                <li>AI tools and practical applications for modern engineering workflows</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item" data-aos="fade-up" data-aos-delay="80">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> 2024</span>
+              </div>
+              <h3 class="timeline__role">Automation Testing</h3>
+              <span class="timeline__company">The Automation College</span>
+              <ul class="timeline__list">
+                <li>Python, Playwright, Selenium, Appium, pytest</li>
+                <li>CI/CD integration and Agile methodologies</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item" data-aos="fade-up" data-aos-delay="160">
+            <div class="timeline__marker"></div>
+            <div class="timeline__card">
+              <div class="timeline__meta">
+                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> 2004 – 2006</span>
+              </div>
+              <h3 class="timeline__role">Practical Engineer (Handesai), Electronics &amp; Computers</h3>
+              <span class="timeline__company">Amal Petah Tikva</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      </div><!-- end qual__columns -->
+
+      <div class="service__strip" data-aos="fade-up">
+        <p>Additional leadership</p>
+        <div>
+          <strong>IDF Reserve · QA Manager</strong>
+          <span>Established QA processes, structured test coverage, and pass/fail criteria for a military simulation platform.</span>
+        </div>
+        <div>
+          <strong>Israeli Air Force · Avionics Specialist · 2006–2013</strong>
+          <span>F-16I avionics troubleshooting, system testing, and technical team leadership.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PORTFOLIO ==================== -->
+  <section id="portfolio" class="section section--alt">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <h2 class="section__title">Quality systems I’ve built.</h2>
+        <p class="section__intro">Manual testing, automation, internal tooling, and release intelligence—built around real product needs.</p>
+      </div>
+
+      <div class="portfolio__carousel" aria-roledescription="carousel" aria-label="QA and automation projects">
+      <div class="portfolio__grid" aria-live="polite">
+        <article class="project__case project__case--visual" id="project-qa-tool" data-aos="fade-up">
+          <img src="img/projects/freetv/platforms.png" alt="Smart TV QA Tool platform selection screen" class="project__image">
+          <div class="project__body"><span class="project__number">02 · Internal Tooling</span><h3>Smart TV QA Management Tool</h3><p>A focused desktop workspace for device setup, app installation, management, information, logs, and daily QA flows across LG webOS, Android TV, Samsung Tizen, and VIDAA.</p><div class="project__tags"><span>Tauri</span><span>Angular</span><span>Rust</span><span>ADB</span></div><a href="projects/freetv-qa-tool.html" class="project__cta">View project <i class="uil uil-arrow-up-right"></i></a></div>
+        </article>
+
+        <article class="project__case project__case--visual" data-aos="fade-up">
+          <img src="img/projects/freetv/testomatio-suite.png" alt="Part of the Smart TV manual test coverage in Testomat.io" class="project__image">
+          <div class="project__body"><span class="project__number">04 · Manual QA</span><h3>Multi-Platform Test System</h3><p>Thousands of authored and maintained manual test cases covering Smart TV, Apple TV, Android TV, mobile, and web. The visible Smart TV suite is only one part of the complete coverage.</p><div class="project__tags"><span>Testomat.io</span><span>Regression</span><span>E2E</span><span>Cross-platform</span></div></div>
+        </article>
+
+        <article class="project__case" data-aos="fade-up"><div class="project__body"><span class="project__number">05 · Automation</span><h3>Cross-Platform Smart TV Framework</h3><p>Python, pytest, and Appium architecture with shared test logic, platform-specific drivers and locators, remote-control navigation, UI assertions, API validation, and Allure reporting.</p><div class="project__tags"><span>Python</span><span>pytest</span><span>Appium</span><span>Allure</span></div></div></article>
+
+        <article class="project__case" data-aos="fade-up"><div class="project__body"><span class="project__number">06 · AI-Assisted QA</span><h3>Jira QA Workflow</h3><p>An AI-assisted workflow for test design, bug reporting, and Jira issue preparation—reducing repetitive preparation while keeping final QA review and judgment in the loop.</p><div class="project__tags"><span>Claude Code</span><span>Codex</span><span>Jira</span><span>Prompt Engineering</span></div></div></article>
+
+        <article class="project__case project__case--visual" id="project-qa-dashboard" data-aos="fade-up"><div class="project__media" aria-label="QA Dashboard screens"><img src="img/projects/qa-dashboard/platform-overview.png" alt="QA Dashboard overview comparing open bugs across platforms"><img src="img/projects/qa-dashboard/dashboard-workflow.png" alt="QA Dashboard workflow for QA leaders"></div><div class="project__body"><span class="project__number">03 · Release Intelligence</span><h3>QA Dashboard</h3><p>A live Jira visibility layer organized by platform, severity, status, regressions, and blockers—helping QA leaders prioritize risk and make evidence-based release decisions.</p><div class="project__tags"><span>Jira</span><span>Cross-platform</span><span>Defect Analysis</span><span>Release Readiness</span></div></div></article>
+
+        <article class="project__case project__case--visual" id="project-mobile-automation" data-aos="fade-up"><div class="project__visual project__visual--mobile" aria-label="Mobile automation architecture"><i class="uil uil-mobile-android"></i><strong>Appium</strong><span>Python automation · Android testing</span></div><div class="project__body"><span class="project__number">01 · Mobile Automation</span><h3>Mobile Automation Project</h3><p>A Python and Appium automation framework for Android testing, structured with pytest, page objects, reusable actions, and Allure reporting.</p><div class="project__tags"><span>Python</span><span>Appium</span><span>pytest</span><span>Allure</span></div><a href="projects/mobile-automation-project.html" class="project__cta">View project <i class="uil uil-arrow-up-right"></i></a></div></article>
+
+        <article class="project__case" data-aos="fade-up"><div class="project__body"><span class="project__number">07 · Web Automation</span><h3>FreeTV Web Automation</h3><p>Playwright-based automation for the FreeTV website, covering web user journeys and supporting reliable regression validation alongside the wider cross-platform QA effort.</p><div class="project__tags"><span>Playwright</span><span>Web</span><span>Regression</span><span>E2E</span></div></div></article>
+
+      </div>
+      <div class="portfolio__controls">
+        <button class="portfolio__arrow" id="portfolio-prev" type="button" aria-label="Previous project"><i class="uil uil-arrow-left"></i></button>
+        <div class="portfolio__dots" id="portfolio-dots" aria-label="Choose a project"></div>
+        <button class="portfolio__arrow" id="portfolio-next" type="button" aria-label="Next project"><i class="uil uil-arrow-right"></i></button>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <h2 class="section__title">Let’s build quality into the product.</h2>
+      </div>
+
+      <div class="contact__grid contact__grid--simple">
+        <div class="contact__info" data-aos="fade-up" data-aos-delay="100">
+          <p class="contact__intro">
+            Looking for senior QA ownership, cross-platform automation, or a sharper release process?<br>
+            Reach me directly through the channels below.
+          </p>
+
+          <div class="contact__items">
+            <a href="mailto:boris103@gmail.com" class="contact__item">
+              <div class="contact__item-icon"><i class="uil uil-envelope"></i></div>
+              <div class="contact__item-text">
+                <span class="contact__item-label">Email</span>
+                <span class="contact__item-value">boris103@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://wa.me/972525927886?text=Hi%20Boris%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you." target="_blank" rel="noopener" class="contact__item" onclick="window.open(this.href, '_blank', 'noopener'); return false;">
+              <div class="contact__item-icon"><i class="uil uil-whatsapp"></i></div>
+              <div class="contact__item-text">
+                <span class="contact__item-label">WhatsApp</span>
+                <span class="contact__item-value">Start a WhatsApp chat</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/boris-sionov/" target="_blank" rel="noopener" class="contact__item">
+              <div class="contact__item-icon"><i class="uil uil-linkedin-alt"></i></div>
+              <div class="contact__item-text">
+                <span class="contact__item-label">LinkedIn</span>
+                <span class="contact__item-value">Open LinkedIn profile</span>
+              </div>
+            </a>
+            <a href="https://github.com/boris-sionov" target="_blank" rel="noopener" class="contact__item">
+              <div class="contact__item-icon"><i class="uil uil-github-alt"></i></div>
+              <div class="contact__item-text">
+                <span class="contact__item-label">GitHub</span>
+                <span class="contact__item-value">Open GitHub profile</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#home" class="nav__logo"><span class="nav__name">Boris Sionov</span><span class="nav__role">QA Lead &amp; Automation Engineer</span></a>
+        <p class="footer__sub">Senior QA Engineer | Product Quality | Test Automation</p>
+      </div>
+
+      <ul class="footer__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#qualification">Experience</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="footer__socials">
+        <a href="https://www.linkedin.com/in/boris-sionov/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="uil uil-linkedin-alt"></i>
+        </a>
+        <a href="https://github.com/boris-sionov" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="uil uil-github-alt"></i>
+        </a>
+      </div>
+    </div>
+    <p class="footer__copy">© 2026 Boris Sionov · Built with care, tested with intent.</p>
+  </footer>
+
+  <!-- ==================== SCROLL TO TOP ==================== -->
+  <button id="scroll-top" class="scroll-top" aria-label="Scroll to top">
+    <i class="uil uil-angle-up"></i>
+  </button>
+
+  <!-- Main Script -->
+  <script src="js/script.js?v=20260910l"></script>
+</body>
 </html>

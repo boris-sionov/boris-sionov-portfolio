@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart TV QA Tool | Boris Sionov</title>
+  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+
+  <!-- Google Fonts -->
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="../css/style.css?v=20260910k">
+</head>
+<body class="project-page">
+  <script>
+    if (localStorage.getItem('theme') === 'light') {
+      document.body.classList.add('light-mode');
+    }
+  </script>
+  <header class="project-detail__header">
+    <nav class="nav container">
+      <a href="../index.html#home" class="nav__logo" aria-label="Boris Sionov, QA Lead and Automation Engineer, home"><span class="nav__name">Boris Sionov</span><span class="nav__role">QA Lead &amp; Automation Engineer</span></a>
+      <div class="project-detail__nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
+          <i class="uil uil-sun theme-toggle__icon--light"></i>
+          <i class="uil uil-moon theme-toggle__icon--dark"></i>
+        </button>
+        <a href="../index.html#portfolio" class="project-detail__back">
+          <i class="uil uil-arrow-left"></i>
+          Back to Portfolio
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="project-detail__hero">
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+
+      <div class="container project-detail__hero-grid">
+        <div class="project-detail__intro">
+          <span class="section__tag">Desktop QA Utility</span>
+          <h1 class="project-detail__title">Smart TV QA Tool</h1>
+          <p class="project-detail__lead">
+            A desktop application for managing Smart TV app testing across LG webOS,
+            Android TV, and future Samsung Tizen flows from one focused QA workspace.
+          </p>
+          <div class="project-detail__actions">
+            <a href="https://github.com/boris-sionov/smart-tv-qa-tool" target="_blank" rel="noopener" class="btn btn--primary">
+              View on GitHub <i class="uil uil-github-alt"></i>
+            </a>
+            <a href="../index.html#portfolio" class="btn btn--outline">
+              Back to Portfolio <i class="uil uil-arrow-left"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="project-video">
+          <video controls preload="metadata" poster="../img/projects/freetv/platforms.png" aria-label="Smart TV QA Tool demonstration">
+            <source src="../img/projects/freetv/smart-tv-qa-tool-demo.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-detail__content section">
+      <div class="container project-detail__grid">
+        <article class="project-detail__panel project-detail__panel--wide">
+          <h2>Project Purpose</h2>
+          <p>
+            Smart TV QA Tool was built to reduce the day-to-day friction of testing apps
+            across television platforms. Instead of switching between command-line tools,
+            device-specific utilities, and manual setup steps, QA engineers get one desktop
+            place to connect devices, manage apps, inspect device state, and support release
+            validation.
+          </p>
+        </article>
+
+        <article class="project-detail__panel project-detail__panel--wide">
+          <h2>Manual Test Coverage</h2>
+          <p>
+            Alongside the internal tooling and automation work, I author and maintain
+            thousands of manual test cases in Testomat.io across Smart TV, Apple TV,
+            Android TV, mobile, and web. The examples below show only part of the
+            Smart TV regression coverage—not the complete test suite.
+          </p>
+          <div class="project-gallery">
+            <figure><img src="../img/projects/freetv/testomatio-suite.png" alt="Part of the Smart TV test suite in Testomat.io"><figcaption>Smart TV test areas and regression coverage</figcaption></figure>
+            <figure><img src="../img/projects/freetv/testomatio-test-cases.png" alt="Installation and registration manual test cases in Testomat.io"><figcaption>Detailed installation and registration scenarios</figcaption></figure>
+          </div>
+        </article>
+
+        <article class="project-detail__panel">
+          <h2>Key Features</h2>
+          <ul class="project-detail__list">
+            <li>Save and manage Smart TV test devices.</li>
+            <li>Install, launch, force-stop, and uninstall apps.</li>
+            <li>Support LG webOS workflows with app, file, terminal, debug, and info views.</li>
+            <li>Support Android TV workflows through ADB-based device communication.</li>
+            <li>Prepare the foundation for Samsung Tizen support.</li>
+          </ul>
+        </article>
+
+        <article class="project-detail__panel">
+          <h2>Platform Coverage</h2>
+          <ul class="project-detail__list">
+            <li><strong>LG webOS:</strong> working base for device and app management.</li>
+            <li><strong>Android TV:</strong> integrated manager for app and device flows.</li>
+            <li><strong>Samsung Tizen:</strong> planned platform direction.</li>
+          </ul>
+        </article>
+
+        <article class="project-detail__panel">
+          <h2>Tech Stack</h2>
+          <div class="project-detail__tags">
+            <span>Tauri 2</span>
+            <span>Angular 18</span>
+            <span>Rust</span>
+            <span>TypeScript</span>
+            <span>ADB</span>
+            <span>Bootstrap</span>
+          </div>
+        </article>
+
+        <article class="project-detail__panel">
+          <h2>QA Value</h2>
+          <p>
+            The tool turns repeated setup and validation tasks into a more reliable workflow,
+            which helps testers move faster, compare platform behavior, and spend more time
+            finding release risks instead of fighting device tooling.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script src="../js/script.js?v=20260909"></script>
+</body>
+</html>

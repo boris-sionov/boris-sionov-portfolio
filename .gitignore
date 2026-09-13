@@ -22,6 +22,14 @@ Thumbs.db
 # Node.js (if using for build tools)
 node_modules/
 
+# Local AI and editor workspace files
+.claude/
+.history/
+.impeccable/
+CLAUDE.md
+DESIGN.md
+PRODUCT.md
+
 # Build output (if using a build process)
 dist/
 build/
