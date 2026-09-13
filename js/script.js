@@ -176,3 +176,53 @@ document.querySelectorAll('.timeline__card').forEach(card => {
     }
   });
 });
+
+// ── 7. HERO ROLE TYPEWRITER ────────────────────────────────
+const heroRole = document.getElementById('hero-role');
+
+if (heroRole && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const roles = [
+    'QA Lead',
+    'Automation Engineer',
+    'Cross-Platform QA Specialist',
+    'CTV & OTT Quality Expert',
+    'AI-Assisted QA Builder',
+    'System Integration Engineer'
+  ];
+  let roleIndex = 0;
+  let characterIndex = roles[0].length;
+  let deleting = false;
+  let roleVisible = true;
+
+  new IntersectionObserver(([entry]) => {
+    roleVisible = entry.isIntersecting;
+  }).observe(heroRole);
+
+  const typeRole = () => {
+    if (document.hidden || !roleVisible) {
+      setTimeout(typeRole, 500);
+      return;
+    }
+
+    const role = roles[roleIndex];
+    heroRole.textContent = role.slice(0, characterIndex);
+
+    if (!deleting && characterIndex === role.length) {
+      deleting = true;
+      setTimeout(typeRole, 1700);
+      return;
+    }
+
+    if (deleting && characterIndex === 0) {
+      deleting = false;
+      roleIndex = (roleIndex + 1) % roles.length;
+      setTimeout(typeRole, 320);
+      return;
+    }
+
+    characterIndex += deleting ? -1 : 1;
+    setTimeout(typeRole, deleting ? 42 : 76);
+  };
+
+  setTimeout(typeRole, 1700);
+}
