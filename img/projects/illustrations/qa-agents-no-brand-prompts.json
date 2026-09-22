@@ -1,0 +1,6 @@
+{
+  "tool": "OpenAI ImageGen",
+  "mode": "edit",
+  "dark": "Use case: text-localization. Asset type: dark-theme portfolio project illustration. Input image: the supplied dark artwork is the edit target. Primary request: remove the word \"FreeTV\" from the large bottom title so it reads exactly \"QA Agents\". Constraints: change only that title text; preserve \"Structured reports / Platform-aware tests\" and every other word, object, position, color, logo, connection, lighting effect, composition, dimensions, and visual detail exactly as shown. Do not redesign or simplify anything. Avoid: extra text, missing text, layout changes, altered UI panels, watermarks.",
+  "light": "Use case: text-localization. Asset type: light-theme portfolio project illustration. Input image: the supplied light artwork is the edit target. Primary request: remove the word \"FreeTV\" from the large bottom title so it reads exactly \"QA Agents\". Constraints: change only that title text; preserve \"Structured reports / Platform-aware tests\" and every other word, object, position, color, logo, connection, lighting effect, composition, dimensions, and visual detail exactly as shown. Do not redesign or simplify anything. Avoid: extra text, missing text, layout changes, altered UI panels, watermarks."
+}

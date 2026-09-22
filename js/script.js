@@ -59,10 +59,19 @@ if (navToggle && navList) {
 
   // Close menu when a link is clicked
   navList.querySelectorAll('.nav__link').forEach(link => {
-    link.addEventListener('click', () => {
+    link.addEventListener('click', (event) => {
       navList.classList.remove('open');
       navToggle.classList.remove('open');
       document.body.style.overflow = '';
+      navToggle.focus({ preventScroll: true });
+      const target = document.querySelector(link.getAttribute('href'));
+      if (target) {
+        event.preventDefault();
+        requestAnimationFrame(() => window.scrollTo({
+          top: target.getBoundingClientRect().top + window.scrollY - 76,
+          behavior: window.matchMedia('(max-width: 760px)').matches ? 'auto' : 'smooth'
+        }));
+      }
     });
   });
 }
@@ -136,7 +145,7 @@ function showProject(index) {
 function startProjectTimer() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   clearInterval(projectTimer);
-  projectTimer = setInterval(() => showProject(currentProject + 1), 5500);
+  projectTimer = setInterval(() => showProject(currentProject + 1), 7500);
 }
 
 if (projectSlides.length && projectDots) {

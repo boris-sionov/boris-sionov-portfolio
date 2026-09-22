@@ -1,0 +1,21 @@
+Edit this mobile automation conceptual illustration. Keep the premium dark navy, violet rim lighting, cyan gesture traces, dimensional devices, readable syntax highlighting, and landscape 3:2 aspect ratio. The specific change is a more layered overlapping composition for BOTH phones AND code.
+
+LEFT: TWO phones overlapping in depth, like a carefully staggered fan. Rear iPhone shifted left and up; front Android shifted right and down and overlapping about 30 percent of the iPhone's width. Both unmistakably separate physical devices, with independent edges, visible top camera areas, and legible iOS / Android platform labels. Keep most of each screen visible; do not hide the iOS label. Subtle differing angles for depth, refined natural occlusion shadows. Preserve beautiful tap ripple, curved swipe arrow and two-finger pinch gesture overlays on the screens, with short Tap / Swipe / Pinch labels. Devices must be smaller than in reference enough to leave generous outer margins and negative space.
+
+RIGHT: FOUR distinct floating code-editor windows in a staggered overlapping cascade, not a flat grid or a vertical nonoverlapping list. Each panel slightly offset diagonally from its neighbor, overlapping only its border or a small empty corner, so all four titles and their 2-3 lines of code remain substantially visible. Composition like a tasteful fanned stack of thin dark glass sheets, with violet edges and soft occlusion shadows. Distribute cascade over right half with enough space; balance against the device pair. Top to bottom, use these titles and illustrative Python code:
+1. "test_login.py"
+"def test_login(app):"
+"    app.tap(sign_in)"
+2. "gestures.py"
+"def swipe_feed(screen):"
+"    screen.swipe_up()"
+3. "page_objects.py"
+"class GalleryPage:"
+"    def zoom(self):"
+"        self.pinch_out()"
+4. "test_report.py"
+"with allure.step('Verify'):"
+"    assert page.is_visible()"
+Text is conceptual code, not actual production evidence. Crisp monospace, muted ivory text with violet keywords and cyan functions. Keep code visually substantial; do not reduce it to unreadable tiny marks. A couple of thin cyan paths connect the phone group and code group.
+
+Preserve compact understated bottom technology strip Python / Appium / pytest / Allure. Remove the separate Page objects / Reusable actions / Allure reporting icon row to free room for the four code panels. No added marketing text, no headline, no charts, no invented results. Sophisticated spacious composition despite the layered objects, restrained glow, all content inside frame, no hands, no real app screenshots. Exactly TWO phones and FOUR code windows.
