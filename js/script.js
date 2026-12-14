@@ -21,16 +21,24 @@ handleScroll(); // run on load
 // ── 2. LIGHT / DARK MODE TOGGLE ─────────────────────────────
 const themeToggle = document.getElementById('theme-toggle');
 
+function syncThemeToggleLabel() {
+  if (!themeToggle) return;
+  const isLight = document.body.classList.contains('light-mode');
+  themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark theme' : 'Switch to light theme');
+}
+
 // Apply saved preference (the portfolio defaults to dark)
 if (localStorage.getItem('theme') === 'light') {
   document.body.classList.add('light-mode');
 }
+syncThemeToggleLabel();
 
 if (themeToggle) {
   themeToggle.addEventListener('click', () => {
     document.body.classList.toggle('light-mode');
     const isLight = document.body.classList.contains('light-mode');
     localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    syncThemeToggleLabel();
   });
 }
 
@@ -54,6 +62,7 @@ if (navToggle && navList) {
   navToggle.addEventListener('click', () => {
     const isOpen = navList.classList.toggle('open');
     navToggle.classList.toggle('open', isOpen);
+    navToggle.setAttribute('aria-expanded', String(isOpen));
     document.body.style.overflow = isOpen ? 'hidden' : '';
   });
 
@@ -62,6 +71,7 @@ if (navToggle && navList) {
     link.addEventListener('click', (event) => {
       navList.classList.remove('open');
       navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
       document.body.style.overflow = '';
       navToggle.focus({ preventScroll: true });
       const target = document.querySelector(link.getAttribute('href'));
@@ -87,16 +97,36 @@ if (sections.length && navLinks.length) {
       if (entry.isIntersecting) {
         const id = entry.target.id;
         navLinks.forEach(link => {
-          link.classList.toggle(
-            'active-link',
-            link.getAttribute('href') === `#${id}`
-          );
+          const active = link.getAttribute('href') === `#${id}`;
+          link.classList.toggle('active-link', active);
+          if (active) link.setAttribute('aria-current', 'true');
+          else link.removeAttribute('aria-current');
         });
       }
     });
   }, { rootMargin: '-40% 0px -55% 0px' });
 
   sections.forEach(s => sectionObserver.observe(s));
+}
+
+// Keep project-page section navigation oriented while the reader scrolls.
+const caseNavLinks = [...document.querySelectorAll('.case-nav a[href^="#"]')];
+if (caseNavLinks.length) {
+  const caseSections = caseNavLinks
+    .map(link => document.querySelector(link.getAttribute('href')))
+    .filter(Boolean);
+
+  const caseSectionObserver = new IntersectionObserver((entries) => {
+    const current = entries.find(entry => entry.isIntersecting);
+    if (!current) return;
+    caseNavLinks.forEach(link => {
+      const active = link.getAttribute('href') === `#${current.target.id}`;
+      if (active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+
+  caseSections.forEach(section => caseSectionObserver.observe(section));
 }
 
 
@@ -126,8 +156,16 @@ if (projectGrid && mobileAutomationProject && qaToolProject && qaDashboardProjec
 const projectSlides = [...document.querySelectorAll('.project__case')];
 const projectDots = document.getElementById('portfolio-dots');
 const projectCarousel = document.querySelector('.portfolio__carousel');
+const projectPause = document.getElementById('portfolio-pause');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let currentProject = 0;
 let projectTimer;
+let projectPaused = false;
+
+// Announce slide changes only when the user moves them, never while autoplay runs.
+function syncProjectLive() {
+  projectGrid?.setAttribute('aria-live', projectPaused || reduceMotion ? 'polite' : 'off');
+}
 
 function showProject(index) {
   currentProject = (index + projectSlides.length) % projectSlides.length;
@@ -143,9 +181,24 @@ function showProject(index) {
 }
 
 function startProjectTimer() {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (reduceMotion || projectPaused) return;
   clearInterval(projectTimer);
   projectTimer = setInterval(() => showProject(currentProject + 1), 7500);
+}
+
+if (projectPause) {
+  if (reduceMotion) {
+    projectPause.hidden = true;
+  } else {
+    projectPause.addEventListener('click', () => {
+      projectPaused = !projectPaused;
+      projectPause.setAttribute('aria-label', projectPaused ? 'Play project rotation' : 'Pause project rotation');
+      projectPause.querySelector('i').className = projectPaused ? 'uil uil-play' : 'uil uil-pause';
+      if (projectPaused) clearInterval(projectTimer);
+      else startProjectTimer();
+      syncProjectLive();
+    });
+  }
 }
 
 if (projectSlides.length && projectDots) {
@@ -163,6 +216,7 @@ if (projectSlides.length && projectDots) {
   projectCarousel?.addEventListener('focusin', () => clearInterval(projectTimer));
   projectCarousel?.addEventListener('focusout', startProjectTimer);
   showProject(0);
+  syncProjectLive();
   startProjectTimer();
 }
 

@@ -1,142 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Smart TV QA Tool | Boris Sionov</title>
-  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
-
-  <!-- Google Fonts -->
-
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="../css/style.css?v=20260920b">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070716">
+<meta name="description" content="A cross-platform desktop QA tool for LG webOS, Android TV, and Samsung Tizen, with device management, app lifecycle controls, debugging, inspection, and stress testing.">
+<title>Smart TV QA Management Tool | Boris Sionov</title>
+<link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+<link rel="stylesheet" href="../css/style.css?v=20261214c">
 </head>
-<body class="project-page">
-  <script>
-    if (localStorage.getItem('theme') === 'light') {
-      document.body.classList.add('light-mode');
-    }
-  </script>
-  <header class="project-detail__header">
-    <nav class="nav container">
-      <a href="../index.html#home" class="nav__logo" aria-label="Boris Sionov, QA Lead and Automation Engineer, home"><span class="nav__name">Boris Sionov</span><span class="nav__role">QA Lead &amp; Automation Engineer</span></a>
-      <div class="project-detail__nav-actions">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
-          <i class="uil uil-sun theme-toggle__icon--light"></i>
-          <i class="uil uil-moon theme-toggle__icon--dark"></i>
-        </button>
-        <a href="../index.html#portfolio" class="project-detail__back">
-          <i class="uil uil-arrow-left"></i>
-          Back to Portfolio
-        </a>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <section class="project-detail__hero">
-      <div class="hero__glow hero__glow--1"></div>
-      <div class="hero__glow hero__glow--2"></div>
-
-      <div class="container project-detail__hero-grid">
-        <div class="project-detail__intro">
-          <span class="section__tag">Desktop QA Utility</span>
-          <h1 class="project-detail__title">Smart TV QA Tool</h1>
-          <p class="project-detail__lead">
-            A desktop application for managing Smart TV app testing across LG webOS,
-            Android TV, and future Samsung Tizen flows from one focused QA workspace.
-          </p>
-          <div class="project-detail__actions">
-            <a href="https://github.com/boris-sionov/smart-tv-qa-tool" target="_blank" rel="noopener" class="btn btn--primary">
-              View on GitHub <i class="uil uil-github-alt"></i>
-            </a>
-            <a href="../index.html#portfolio" class="btn btn--outline">
-              Back to Portfolio <i class="uil uil-arrow-left"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="project-video">
-          <video controls preload="metadata" poster="../img/projects/freetv/platforms.png" aria-label="Smart TV QA Tool demonstration">
-            <source src="../img/projects/freetv/smart-tv-qa-tool-demo.mp4" type="video/mp4">
-          </video>
-        </div>
-      </div>
-    </section>
-
-    <section class="project-detail__content section">
-      <div class="container project-detail__grid">
-        <article class="project-detail__panel project-detail__panel--wide">
-          <h2>Project Purpose</h2>
-          <p>
-            Smart TV QA Tool was built to reduce the day-to-day friction of testing apps
-            across television platforms. Instead of switching between command-line tools,
-            device-specific utilities, and manual setup steps, QA engineers get one desktop
-            place to connect devices, manage apps, inspect device state, and support release
-            validation.
-          </p>
-        </article>
-
-        <article class="project-detail__panel project-detail__panel--wide">
-          <h2>Manual Test Coverage</h2>
-          <p>
-            Alongside the internal tooling and automation work, I author and maintain
-            thousands of manual test cases in Testomat.io across Smart TV, Apple TV,
-            Android TV, mobile, and web. The examples below show only part of the
-            Smart TV regression coverage—not the complete test suite.
-          </p>
-          <div class="project-gallery">
-            <figure><img src="../img/projects/freetv/testomatio-suite.webp" alt="Part of the Smart TV test suite in Testomat.io" width="694" height="700" loading="lazy"><figcaption>Smart TV test areas and regression coverage</figcaption></figure>
-            <figure><img src="../img/projects/freetv/testomatio-test-cases.webp" alt="Installation and registration manual test cases in Testomat.io" width="700" height="569" loading="lazy"><figcaption>Detailed installation and registration scenarios</figcaption></figure>
-          </div>
-        </article>
-
-        <article class="project-detail__panel">
-          <h2>Key Features</h2>
-          <ul class="project-detail__list">
-            <li>Save and manage Smart TV test devices.</li>
-            <li>Install, launch, force-stop, and uninstall apps.</li>
-            <li>Support LG webOS workflows with app, file, terminal, debug, and info views.</li>
-            <li>Support Android TV workflows through ADB-based device communication.</li>
-            <li>Prepare the foundation for Samsung Tizen support.</li>
-          </ul>
-        </article>
-
-        <article class="project-detail__panel">
-          <h2>Platform Coverage</h2>
-          <ul class="project-detail__list">
-            <li><strong>LG webOS:</strong> working base for device and app management.</li>
-            <li><strong>Android TV:</strong> integrated manager for app and device flows.</li>
-            <li><strong>Samsung Tizen:</strong> planned platform direction.</li>
-          </ul>
-        </article>
-
-        <article class="project-detail__panel">
-          <h2>Tech Stack</h2>
-          <div class="project-detail__tags">
-            <span>Tauri 2</span>
-            <span>Angular 18</span>
-            <span>Rust</span>
-            <span>TypeScript</span>
-            <span>ADB</span>
-            <span>Bootstrap</span>
-          </div>
-        </article>
-
-        <article class="project-detail__panel">
-          <h2>QA Value</h2>
-          <p>
-            The tool turns repeated setup and validation tasks into a more reliable workflow,
-            which helps testers move faster, compare platform behavior, and spend more time
-            finding release risks instead of fighting device tooling.
-          </p>
-        </article>
-      </div>
-    </section>
-  </main>
-  <script src="../js/script.js?v=20260909"></script>
-</body>
-</html>
+<body class="project-page case-study">
+<script>if(localStorage.getItem('theme')==='light')document.body.classList.add('light-mode');</script>
+<a class="case-skip" href="#main">Skip to project</a>
+<header class="project-detail__header"><nav class="nav container" aria-label="Main navigation">
+<a href="../index.html#home" class="nav__logo" aria-label="Boris Sionov, home"><span class="nav__name">Boris Sionov</span><span class="nav__role">QA Lead &amp; Automation Engineer</span></a>
+<div class="project-detail__nav-actions"><button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode"><i class="uil uil-sun theme-toggle__icon--light" aria-hidden="true"></i><i class="uil uil-moon theme-toggle__icon--dark" aria-hidden="true"></i></button><a class="project-detail__back" href="../index.html#portfolio">← All projects</a></div>
+</nav></header>
+<main id="main">
+<section class="case-hero container" aria-labelledby="project-title"><div>
+<p class="case-kicker">Project 02 / 07 · Internal tooling</p><h1 id="project-title">Smart TV QA Management Tool</h1><p class="case-lead">One native desktop workspace for LG webOS, Android TV, and Samsung Tizen QA.</p>
+<div class="project-detail__tags"><span>Tauri 2</span><span>Angular 18</span><span>Rust</span><span>TypeScript</span><span>ADB</span><span>SDB</span><span>Luna API</span></div><div class="project-detail__actions"><a class="btn btn--primary" href="https://github.com/boris-sionov/smart-tv-qa-tool">View repository <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div>
+</div><figure class="case-art"><div class="project-video"><iframe src="https://www.youtube-nocookie.com/embed/uYnDg0J6vs0?rel=0&amp;cc_load_policy=1" title="Smart TV QA Management Tool walkthrough" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></figure></section>
+<nav class="case-nav" aria-label="On this page"><div class="container"><a href="#overview">Overview</a><a href="#contribution">My contribution</a><a href="#architecture">Architecture</a><a href="#daily-work">Daily workflow</a><a href="#capabilities">Capabilities</a><a href="#coverage">Platforms</a></div></nav>
+<div class="container case-content">
+<section class="case-row" id="overview"><div><h2>Why this project exists</h2></div><p>Smart TV QA normally means switching between platform CLIs, device stores, signing tools, terminals, debuggers, and remote controls. I built one native desktop application that brings the repeated workflows for LG webOS, Android TV, and Samsung Tizen into a single platform-aware workspace.</p></section>
+<section class="case-row" id="contribution"><div><h2>What I built</h2></div><p>I unified three different platform paths behind an Angular 18 interface and a Tauri 2 / Rust backend. I extended the open-source webOS Dev Manager foundation for LG, rebuilt the workflows from an internal Python Android QA tool in Angular and Rust, and implemented Samsung Tizen support around SDB, the Tizen CLI, signed WGT packaging, certificate handling, remote control, inspection, and stress testing.</p></section>
+<section class="case-row" id="architecture"><div><h2>How the tool is structured</h2></div><figure class="case-stack">
+<ol class="case-stack__layers">
+<li><span class="case-stack__node" aria-hidden="true">1</span><div class="case-stack__card"><span class="case-kicker">Interface</span><strong>Angular 18 workspace</strong><p>Select a platform, saved device, application, and QA operation.</p><span class="case-stack__tech">Angular · TS</span></div></li>
+<li><span class="case-stack__node" aria-hidden="true">2</span><div class="case-stack__card"><span class="case-kicker">Desktop bridge</span><strong>Tauri invoke layer</strong><p>Keep platform CLI and filesystem access behind native commands.</p><span class="case-stack__tech">Tauri 2</span></div></li>
+<li><span class="case-stack__node" aria-hidden="true">3</span><div class="case-stack__card"><span class="case-kicker">Backend</span><strong>Rust command plugins</strong><p>Manage processes, packages, connections, files, and progress events.</p><span class="case-stack__tech">Rust</span></div></li>
+</ol>
+<div class="case-stack__routes"><span class="case-stack__node" aria-hidden="true">4</span><div><span class="case-kicker">Platform layer</span><strong>Each operation runs through the platform's real tooling</strong></div></div>
+<ul class="case-stack__targets">
+<li><strong>LG webOS</strong><small>SSH · Luna · SFTP · PTY</small><span class="case-stack__status">Supported</span></li>
+<li><strong>Android TV</strong><small>ADB</small><span class="case-stack__status">Supported</span></li>
+<li><strong>Samsung Tizen</strong><small>SDB</small><span class="case-stack__status">Supported</span></li>
+<li class="is-planned"><strong>VIDAA</strong><small>MQTT over TLS researched</small><span class="case-stack__status">Planned</span></li>
+</ul>
+<figcaption>The Angular interface never calls platform CLIs directly. Tauri commands hand the work to Rust, which routes it through LG SSH and Luna services, Android ADB, or Samsung SDB and Tizen tooling.</figcaption>
+</figure></section>
+<section class="case-row" id="daily-work"><div><h2>How I use it in daily QA work</h2></div><ol class="case-steps"><li><h3>Select the platform and target TV</h3><p>Open a saved LG, Android TV, or Samsung device and move directly into the tools available for that platform.</p></li><li><h3>Identify the installed build</h3><p>Review developer applications, versions, device information, and environment-specific artwork before starting validation.</p></li><li><h3>Prepare and install the package</h3><p>Install IPK, APK, or WGT packages. For Samsung, the tool can rebuild and sign the WGT while matching the distributor certificate to the television's DUID.</p></li><li><h3>Exercise and investigate the application</h3><p>Launch, stop, uninstall, inspect, control, or stress-test the selected app, then use the platform-specific logs, terminal, files, and debug information available for the investigation.</p></li></ol></section>
+<section class="case-row" id="capabilities"><div><h2>Platform-specific depth</h2></div><div class="case-platform-stack"><article class="case-platform-card case-platform-card--featured"><span class="case-kicker">Samsung Tizen</span><h3>Built around the real signing and device workflow</h3><ul><li>Connects through SDB and orchestrates the Tizen CLI from Rust.</li><li>Rebuilds double-packaged WGT files, applies environment and version artwork, signs them, and installs them on the TV.</li><li>Reads the TV DUID and selects a distributor certificate profile that actually covers the target device.</li><li>Supports app listing, versions, launch, kill, uninstall, remote keys, inspection, and configurable stress runs with content checks.</li></ul></article><article class="case-platform-card"><span class="case-kicker">LG webOS</span><h3>Deep investigation tools</h3><ul><li>App lifecycle management through SSH and Luna services.</li><li>SFTP file manager and an SSH PTY terminal.</li><li>Device information, developer-mode renewal, remote control, logs, crash reports, and stress testing.</li></ul></article><article class="case-platform-card"><span class="case-kicker">Android TV</span><h3>Repeatable ADB workflows</h3><ul><li>ADB managed through the Rust backend.</li><li>Saved devices, setup guidance, app list, install, launch, kill, uninstall, and device information.</li><li>Environment-aware icons make different QA builds easier to identify in the tool.</li></ul></article></div></section>
+<section class="case-row" id="coverage"><div><h2>Platform support</h2></div><ul class="case-coverage case-support"><li><span class="case-support__status case-support__status--current">Supported today</span>LG webOS · SSH, Luna, SFTP</li><li><span class="case-support__status case-support__status--current">Supported today</span>Android TV · ADB</li><li><span class="case-support__status case-support__status--current">Supported today</span>Samsung Tizen · SDB</li><li><span class="case-support__status case-support__status--planned">Planned</span>VIDAA · MQTT-over-TLS research completed</li></ul></section>
+<section class="case-row" id="value"><div><h2>Why it matters for QA</h2></div><p>The tool turns fragile, platform-specific command sequences into visible and repeatable QA workflows. It reduces setup and signing mistakes, keeps device and application context close to the investigation, and makes the same daily lifecycle work accessible across three very different Smart TV platforms. VIDAA remains clearly separated as future work.</p></section>
+</div>
+<footer class="case-footer container"><a href="../index.html#portfolio">← Back to portfolio</a><a class="case-footer__contact" href="../index.html#contact">Discuss this project</a><a href="qa-dashboard.html"><span class="case-kicker">Next project</span><strong>QA Dashboard →</strong></a></footer>
+</main><script src="../js/script.js?v=20261214c"></script>
+</body></html>

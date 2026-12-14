@@ -1,136 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mobile Automation Project | Boris Sionov</title>
-  <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
-
-  <!-- Google Fonts -->
-
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="../css/style.css?v=20260920b">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070716">
+<meta name="description" content="A reusable Android testing framework, from app launch to readable test reports.">
+<title>Mobile Automation Project | Boris Sionov</title>
+<link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+<link rel="stylesheet" href="../css/style.css?v=20261214c">
 </head>
-<body class="project-page">
-  <script>
-    if (localStorage.getItem('theme') === 'light') {
-      document.body.classList.add('light-mode');
-    }
-  </script>
-  <header class="project-detail__header">
-    <nav class="nav container">
-      <a href="../index.html#home" class="nav__logo" aria-label="Boris Sionov, QA Lead and Automation Engineer, home"><span class="nav__name">Boris Sionov</span><span class="nav__role">QA Lead &amp; Automation Engineer</span></a>
-      <div class="project-detail__nav-actions">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
-          <i class="uil uil-sun theme-toggle__icon--light"></i>
-          <i class="uil uil-moon theme-toggle__icon--dark"></i>
-        </button>
-        <a href="../index.html#portfolio" class="project-detail__back">
-          <i class="uil uil-arrow-left"></i>
-          Back to Portfolio
-        </a>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <section class="project-detail__hero">
-      <div class="hero__glow hero__glow--1"></div>
-      <div class="hero__glow hero__glow--2"></div>
-
-      <div class="container project-detail__hero-grid">
-        <div class="project-detail__intro">
-          <span class="section__tag">Mobile Test Automation</span>
-          <h1 class="project-detail__title">Mobile Automation Project</h1>
-          <p class="project-detail__lead">
-            A Python and Appium automation framework for Android app testing, built
-            with page objects, reusable UI actions, configuration-driven capabilities,
-            pytest execution, and Allure reporting.
-          </p>
-          <div class="project-detail__actions">
-            <a href="https://github.com/boris-sionov/mobiile-automation-project" target="_blank" rel="noopener" class="btn btn--primary">
-              View on GitHub <i class="uil uil-github-alt"></i>
-            </a>
-            <a href="https://www.youtube.com/watch?v=LiiSvic120w" target="_blank" rel="noopener" class="btn btn--outline">
-              Watch Demo <i class="uil uil-youtube"></i>
-            </a>
-            <a href="../index.html#portfolio" class="btn btn--outline">
-              Back to Portfolio <i class="uil uil-arrow-left"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="project-video">
-          <iframe
-            src="https://www.youtube.com/embed/LiiSvic120w"
-            title="Mobile Automation Project demo"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-          </iframe>
-        </div>
-      </div>
-    </section>
-
-    <section class="project-detail__content section">
-      <div class="container project-detail__grid">
-        <article class="project-detail__panel project-detail__panel--wide">
-          <h2>Project Purpose</h2>
-          <p>
-            Mobile Automation Project was built to demonstrate a practical Android test
-            automation framework that can launch an app, navigate core screens, validate
-            UI behavior, and produce test reports. It focuses on clean test structure and
-            reusable framework layers rather than one-off scripts.
-          </p>
-        </article>
-
-        <article class="project-detail__panel">
-          <h2>Key Features</h2>
-          <ul class="project-detail__list">
-            <li>Android automation with Appium and UiAutomator2.</li>
-            <li>Page Object Model for app screens and flows.</li>
-            <li>Reusable base actions, UI actions, and UI verification helpers.</li>
-            <li>Pytest fixtures for Appium server, driver setup, and teardown.</li>
-            <li>Allure report generation for test visibility.</li>
-          </ul>
-        </article>
-
-        <article class="project-detail__panel">
-          <h2>Test Coverage</h2>
-          <ul class="project-detail__list">
-            <li>Login screen validations.</li>
-            <li>Contact form data entry and submission flows.</li>
-            <li>Tab activity navigation.</li>
-            <li>Scroll view interactions.</li>
-            <li>Open-all-pages smoke coverage.</li>
-          </ul>
-        </article>
-
-        <article class="project-detail__panel">
-          <h2>Tech Stack</h2>
-          <div class="project-detail__tags">
-            <span>Python</span>
-            <span>Appium</span>
-            <span>UiAutomator2</span>
-            <span>pytest</span>
-            <span>Selenium</span>
-            <span>Allure</span>
-          </div>
-        </article>
-
-        <article class="project-detail__panel">
-          <h2>QA Value</h2>
-          <p>
-            The framework shows how mobile QA can move from manual repeated checks to
-            maintainable automated flows, with central configuration, shared waits and
-            actions, readable tests, and reporting that makes failures easier to review.
-          </p>
-        </article>
-      </div>
-    </section>
-  </main>
-  <script src="../js/script.js?v=20260910e"></script>
-</body>
-</html>
+<body class="project-page case-study">
+<script>if(localStorage.getItem('theme')==='light')document.body.classList.add('light-mode');</script>
+<a class="case-skip" href="#main">Skip to project</a>
+<header class="project-detail__header"><nav class="nav container" aria-label="Main navigation">
+<a href="../index.html#home" class="nav__logo" aria-label="Boris Sionov, home"><span class="nav__name">Boris Sionov</span><span class="nav__role">QA Lead &amp; Automation Engineer</span></a>
+<div class="project-detail__nav-actions"><button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode"><i class="uil uil-sun theme-toggle__icon--light" aria-hidden="true"></i><i class="uil uil-moon theme-toggle__icon--dark" aria-hidden="true"></i></button><a class="project-detail__back" href="../index.html#portfolio">← All projects</a></div>
+</nav></header>
+<main id="main">
+<section class="case-hero container" aria-labelledby="project-title"><div>
+<p class="case-kicker">Project 01 / 07 · Mobile automation</p><h1 id="project-title">Mobile Automation Project</h1><p class="case-lead">A reusable Android testing framework, from app launch to readable test reports.</p>
+<div class="project-detail__tags"><span>Python</span><span>Appium</span><span>UiAutomator2</span><span>pytest</span><span>Selenium</span><span>Allure</span></div><div class="project-detail__actions"><a class="btn btn--primary" href="https://github.com/boris-sionov/mobiile-automation-project">View repository <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div>
+</div><figure class="case-art"><div class="project-video"><iframe src="https://www.youtube-nocookie.com/embed/LiiSvic120w?rel=0" title="Mobile Automation Project demonstration" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></figure></section>
+<nav class="case-nav" aria-label="On this page"><div class="container"><a href="#overview">Overview</a><a href="#contribution">My contribution</a><a href="#architecture">Architecture</a><a href="#workflow">Workflow</a><a href="#coverage">Coverage</a><a href="#value">QA value</a></div></nav>
+<div class="container case-content">
+<section class="case-row" id="overview"><div><span class="case-kicker">The context</span><h2>Why this project exists</h2></div><p>Android regression testing needs repeatable setup, clear checks, and test code that stays manageable as coverage grows.</p></section>
+<section class="case-row" id="contribution"><div><span class="case-kicker">My contribution</span><h2>What I worked on</h2></div><p>Built a Python and Appium framework using page objects, reusable UI actions and verifications, and pytest fixtures for driver and Appium server setup and teardown.</p></section>
+<section class="case-row" id="architecture"><div><h2>How the framework is structured</h2></div><figure class="case-stack">
+<ol class="case-stack__layers">
+<li><span class="case-stack__node" aria-hidden="true">1</span><div class="case-stack__card"><span class="case-kicker">Test intent</span><strong>pytest test suite</strong><p>Readable scenarios describe the behavior under test.</p><span class="case-stack__tech">pytest</span></div></li>
+<li><span class="case-stack__node" aria-hidden="true">2</span><div class="case-stack__card"><span class="case-kicker">Setup</span><strong>Fixtures and configuration</strong><p>Start the Appium service and create the Android driver.</p><span class="case-stack__tech">Fixtures</span></div></li>
+<li><span class="case-stack__node" aria-hidden="true">3</span><div class="case-stack__card"><span class="case-kicker">Reusable layer</span><strong>Page objects and UI actions</strong><p>Keep locators, waits, gestures, and validations reusable.</p><span class="case-stack__tech">Page objects</span></div></li>
+<li><span class="case-stack__node" aria-hidden="true">4</span><div class="case-stack__card"><span class="case-kicker">Execution</span><strong>Appium and UiAutomator2</strong><p>Translate test actions into Android device interactions.</p><span class="case-stack__tech">Appium</span></div></li>
+</ol>
+<div class="case-stack__routes"><span class="case-stack__node" aria-hidden="true">5</span><div><span class="case-kicker">Target and output</span><strong>Every run exercises the app and records the result</strong></div></div>
+<ul class="case-stack__targets case-stack__targets--2">
+<li><strong>Android application</strong><small>Exercise the real user flow and verify expected behavior.</small><span class="case-stack__status">Target</span></li>
+<li><strong>Allure reports</strong><small>Assertions and execution results collected for review.</small><span class="case-stack__status">Output</span></li>
+</ul>
+<figcaption>Tests move from readable pytest scenarios through reusable interaction layers to the Android application, with results collected for review.</figcaption>
+</figure></section>
+<section class="case-row" id="workflow"><div><span class="case-kicker">How it works</span><h2>The workflow</h2></div><ol class="case-steps"><li><h3>Set up</h3><p>Initialize the Appium server and Android driver through pytest fixtures.</p></li><li><h3>Exercise the app</h3><p>Use page objects and shared actions to navigate and interact with the application.</p></li><li><h3>Verify and report</h3><p>Run assertions, capture results in Allure, and tear down the test session.</p></li></ol></section>
+<section class="case-row" id="coverage"><div><span class="case-kicker">Project scope</span><h2>Coverage and capabilities</h2></div><ul class="case-coverage"><li>Login validation</li><li>Contact-form entry and submission</li><li>Tab navigation and scrolling</li><li>Open-all-pages smoke coverage</li></ul></section>
+<section class="case-row" id="value"><div><span class="case-kicker">Why it matters</span><h2>QA value</h2></div><p>Shared waits and actions keep repeated interaction logic in one place. Page objects separate screen details from test intent, while Allure makes execution results easier to review.</p></section>
+</div>
+<footer class="case-footer container"><a href="../index.html#portfolio">← Back to portfolio</a><a class="case-footer__contact" href="../index.html#contact">Discuss this project</a><a href="freetv-qa-tool.html"><span class="case-kicker">Next project</span><strong>Smart TV QA Management Tool →</strong></a></footer>
+</main><script src="../js/script.js?v=20261214c"></script>
+</body></html>

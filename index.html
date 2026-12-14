@@ -3,16 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070716">
   <title>Boris Sionov | Senior QA Engineer</title>
+  <meta name="description" content="Boris Sionov, Senior QA Engineer and QA Lead with 10+ years across software, embedded systems, and hardware-software products. Cross-platform automation, Smart TV QA, and AI-assisted testing.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Boris Sionov | Senior QA Engineer">
+  <meta property="og:description" content="QA Lead and automation engineer: product quality ownership across web, mobile, Smart TV, and embedded systems.">
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 
   <!-- Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="css/style.css?v=20260920b">
+  <link rel="stylesheet" href="css/style.css?v=20261214c">
 </head>
 <body>
+  <a class="skip-link" href="#about">Skip to content</a>
 
   <!-- ==================== HEADER ==================== -->
   <header id="header" class="header">
@@ -20,7 +29,7 @@
       <a href="#home" class="nav__logo" aria-label="Boris Sionov, QA Lead and Automation Engineer, home"><span class="nav__name">Boris Sionov</span><span class="nav__role">QA Lead &amp; Automation Engineer</span></a>
 
       <ul class="nav__list" id="nav-list">
-        <li><a href="#home"          class="nav__link active-link">Home</a></li>
+        <li><a href="#home"          class="nav__link active-link" aria-current="true">Home</a></li>
         <li><a href="#about"         class="nav__link">About</a></li>
         <li><a href="#portfolio"     class="nav__link">Portfolio</a></li>
         <li><a href="#skills"        class="nav__link">Skills</a></li>
@@ -29,11 +38,11 @@
       </ul>
 
       <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
-        <i class="uil uil-sun theme-toggle__icon--light"></i>
-        <i class="uil uil-moon theme-toggle__icon--dark"></i>
+        <i class="uil uil-sun theme-toggle__icon--light" aria-hidden="true"></i>
+        <i class="uil uil-moon theme-toggle__icon--dark" aria-hidden="true"></i>
       </button>
 
-      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav__toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-controls="nav-list" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
@@ -64,26 +73,26 @@
 
         <div class="hero__buttons">
           <a href="#contact" class="btn btn--primary">
-            Let's talk <i class="uil uil-message"></i>
+            Let's talk <i class="uil uil-message" aria-hidden="true"></i>
           </a>
           <a href="#portfolio" class="btn btn--outline">
-            View my work <i class="uil uil-arrow-right"></i>
+            View my work <i class="uil uil-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
 
         <div class="hero__socials">
           <a href="https://www.linkedin.com/in/boris-sionov/" target="_blank" rel="noopener" class="hero__social" aria-label="LinkedIn">
-            <i class="uil uil-linkedin-alt"></i>
+            <i class="uil uil-linkedin-alt" aria-hidden="true"></i>
           </a>
           <a href="https://github.com/boris-sionov" target="_blank" rel="noopener" class="hero__social" aria-label="GitHub">
-            <i class="uil uil-github-alt"></i>
+            <i class="uil uil-github-alt" aria-hidden="true"></i>
           </a>
         </div>
       </div>
 
       <div class="hero__image" aria-label="Professional profile and quality coverage">
         <div class="hero__img-ring">
-          <img src="img/boris-sionov.webp" alt="Portrait of Boris Sionov" class="hero__img" width="840" height="840">
+          <img src="img/boris-sionov.webp" alt="Portrait of Boris Sionov" class="hero__img" width="840" height="840" fetchpriority="high" decoding="async">
         </div>
         <div class="hero__matrix">
           <p>Quality coverage</p>
@@ -94,7 +103,7 @@
     </div>
 
     <a href="#about" class="hero__scroll" aria-label="Scroll down">
-      <i class="uil uil-angle-double-down"></i>
+      <i class="uil uil-angle-double-down" aria-hidden="true"></i>
     </a>
   </section>
 
@@ -150,21 +159,21 @@
 
           <div class="about__details">
             <div class="about__detail">
-              <i class="uil uil-map-marker"></i>
+              <i class="uil uil-map-marker" aria-hidden="true"></i>
               <span>Israel</span>
             </div>
             <div class="about__detail">
-              <i class="uil uil-graduation-cap"></i>
+              <i class="uil uil-graduation-cap" aria-hidden="true"></i>
               <span>Product Quality Ownership</span>
             </div>
             <div class="about__detail">
-              <i class="uil uil-atom"></i>
+              <i class="uil uil-atom" aria-hidden="true"></i>
               <span>AI-Assisted QA</span>
             </div>
           </div>
 
           <a href="#contact" class="btn btn--primary">
-            Let's Talk <i class="uil uil-arrow-right"></i>
+            Let's Talk <i class="uil uil-arrow-right" aria-hidden="true"></i>
           </a>
         </div>
       </div>
@@ -180,7 +189,7 @@
 
       <div class="skills__grid">
         <div class="skill__card" data-aos="fade-up" data-aos-delay="0">
-          <div class="skill__icon"><i class="uil uil-robot"></i></div>
+          <div class="skill__icon"><i class="uil uil-robot" aria-hidden="true"></i></div>
           <h3 class="skill__title">Automation &amp; Programming</h3>
           <div class="skill__tags">
             <span>Python</span>
@@ -194,7 +203,7 @@
         </div>
 
         <div class="skill__card" data-aos="fade-up" data-aos-delay="80">
-          <div class="skill__icon"><i class="uil uil-atom"></i></div>
+          <div class="skill__icon"><i class="uil uil-atom" aria-hidden="true"></i></div>
           <h3 class="skill__title">AI-Assisted QA</h3>
           <div class="skill__tags">
             <span>Claude Code</span>
@@ -207,7 +216,7 @@
         </div>
 
         <div class="skill__card" data-aos="fade-up" data-aos-delay="160">
-          <div class="skill__icon"><i class="uil uil-mobile-android"></i></div>
+          <div class="skill__icon"><i class="uil uil-mobile-android" aria-hidden="true"></i></div>
           <h3 class="skill__title">Platforms</h3>
           <div class="skill__tags">
             <span>Embedded Systems</span>
@@ -222,7 +231,7 @@
         </div>
 
         <div class="skill__card" data-aos="fade-up" data-aos-delay="240">
-          <div class="skill__icon"><i class="uil uil-server-network"></i></div>
+          <div class="skill__icon"><i class="uil uil-server-network" aria-hidden="true"></i></div>
           <h3 class="skill__title">Testing Expertise</h3>
           <div class="skill__tags">
             <span>E2E Testing</span>
@@ -239,7 +248,7 @@
         </div>
 
         <div class="skill__card" data-aos="fade-up" data-aos-delay="320">
-          <div class="skill__icon"><i class="uil uil-wrench"></i></div>
+          <div class="skill__icon"><i class="uil uil-wrench" aria-hidden="true"></i></div>
           <h3 class="skill__title">Tools</h3>
           <div class="skill__tags">
             <span>Git / GitHub Actions</span>
@@ -254,7 +263,7 @@
         </div>
 
         <div class="skill__card" data-aos="fade-up" data-aos-delay="400">
-          <div class="skill__icon"><i class="uil uil-clipboard-notes"></i></div>
+          <div class="skill__icon"><i class="uil uil-clipboard-notes" aria-hidden="true"></i></div>
           <h3 class="skill__title">Methodologies</h3>
           <div class="skill__tags">
             <span>Test Strategy</span>
@@ -279,15 +288,15 @@
 
       <!-- Work Timeline -->
       <div class="qual__col">
-        <h3 class="qual__col-title"><i class="uil uil-briefcase-alt"></i> Work Experience</h3>
+        <h3 class="qual__col-title"><i class="uil uil-briefcase-alt" aria-hidden="true"></i> Work Experience</h3>
         <div class="timeline">
 
           <div class="timeline__item" data-aos="fade-up">
-            <div class="timeline__marker"><i class="uil uil-compass"></i></div>
+            <div class="timeline__marker"><i class="uil uil-compass" aria-hidden="true"></i></div>
             <div class="timeline__card">
               <div class="timeline__meta">
-                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> Jul 2023 – Present</span>
-                <span class="timeline__location"><i class="uil uil-map-marker"></i> Israel</span>
+                <span class="timeline__date"><i class="uil uil-calendar-alt" aria-hidden="true"></i> Jul 2023 – Present</span>
+                <span class="timeline__location"><i class="uil uil-map-marker" aria-hidden="true"></i> Israel</span>
               </div>
               <h3 class="timeline__role">QA Lead</h3>
               <span class="timeline__company">FreeTV</span>
@@ -303,11 +312,11 @@
           </div>
 
           <div class="timeline__item" data-aos="fade-up" data-aos-delay="80">
-            <div class="timeline__marker"><i class="uil uil-heart-medical"></i></div>
+            <div class="timeline__marker"><i class="uil uil-heart-medical" aria-hidden="true"></i></div>
             <div class="timeline__card">
               <div class="timeline__meta">
-                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> May 2022 – Jul 2023</span>
-                <span class="timeline__location"><i class="uil uil-map-marker"></i> Israel</span>
+                <span class="timeline__date"><i class="uil uil-calendar-alt" aria-hidden="true"></i> May 2022 – Jul 2023</span>
+                <span class="timeline__location"><i class="uil uil-map-marker" aria-hidden="true"></i> Israel</span>
               </div>
               <h3 class="timeline__role">Senior QA Engineer</h3>
               <span class="timeline__company">Neuroderm</span>
@@ -320,11 +329,11 @@
           </div>
 
           <div class="timeline__item" data-aos="fade-up" data-aos-delay="160">
-            <div class="timeline__marker"><i class="uil uil-tv-retro"></i></div>
+            <div class="timeline__marker"><i class="uil uil-tv-retro" aria-hidden="true"></i></div>
             <div class="timeline__card">
               <div class="timeline__meta">
-                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> Nov 2020 – May 2022</span>
-                <span class="timeline__location"><i class="uil uil-map-marker"></i> Israel</span>
+                <span class="timeline__date"><i class="uil uil-calendar-alt" aria-hidden="true"></i> Nov 2020 – May 2022</span>
+                <span class="timeline__location"><i class="uil uil-map-marker" aria-hidden="true"></i> Israel</span>
               </div>
               <h3 class="timeline__role">Senior QA Engineer</h3>
               <span class="timeline__company">Kaltura</span>
@@ -338,11 +347,11 @@
           </div>
 
           <div class="timeline__item" data-aos="fade-up" data-aos-delay="240">
-            <div class="timeline__marker"><i class="uil uil-cog"></i></div>
+            <div class="timeline__marker"><i class="uil uil-cog" aria-hidden="true"></i></div>
             <div class="timeline__card">
               <div class="timeline__meta">
-                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> Apr 2016 – Nov 2020</span>
-                <span class="timeline__location"><i class="uil uil-map-marker"></i> Israel</span>
+                <span class="timeline__date"><i class="uil uil-calendar-alt" aria-hidden="true"></i> Apr 2016 – Nov 2020</span>
+                <span class="timeline__location"><i class="uil uil-map-marker" aria-hidden="true"></i> Israel</span>
               </div>
               <h3 class="timeline__role">QA Engineer &amp; System Integration Engineer</h3>
               <span class="timeline__company">Highcon</span>
@@ -354,10 +363,10 @@
           </div>
 
           <div class="timeline__item" data-aos="fade-up" data-aos-delay="320">
-            <div class="timeline__marker"><i class="uil uil-print"></i></div>
+            <div class="timeline__marker"><i class="uil uil-print" aria-hidden="true"></i></div>
             <div class="timeline__card">
               <div class="timeline__meta">
-                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> Jan 2013 – Apr 2016</span>
+                <span class="timeline__date"><i class="uil uil-calendar-alt" aria-hidden="true"></i> Jan 2013 – Apr 2016</span>
               </div>
               <h3 class="timeline__role">System Integration Engineer</h3>
               <span class="timeline__company">HP – Indigo</span>
@@ -373,14 +382,14 @@
 
       <!-- Education Timeline -->
       <div class="qual__col">
-        <h3 class="qual__col-title"><i class="uil uil-graduation-cap"></i> Education</h3>
+        <h3 class="qual__col-title"><i class="uil uil-graduation-cap" aria-hidden="true"></i> Education</h3>
         <div class="timeline">
 
           <div class="timeline__item" data-aos="fade-up">
-            <div class="timeline__marker"><i class="uil uil-robot"></i></div>
+            <div class="timeline__marker"><i class="uil uil-robot" aria-hidden="true"></i></div>
             <div class="timeline__card">
               <div class="timeline__meta">
-                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> 2025</span>
+                <span class="timeline__date"><i class="uil uil-calendar-alt" aria-hidden="true"></i> 2025</span>
               </div>
               <h3 class="timeline__role">AI Toolbox Course</h3>
               <span class="timeline__company">Atid College</span>
@@ -391,10 +400,10 @@
           </div>
 
           <div class="timeline__item" data-aos="fade-up" data-aos-delay="80">
-            <div class="timeline__marker"><i class="uil uil-server-network"></i></div>
+            <div class="timeline__marker"><i class="uil uil-server-network" aria-hidden="true"></i></div>
             <div class="timeline__card">
               <div class="timeline__meta">
-                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> 2024</span>
+                <span class="timeline__date"><i class="uil uil-calendar-alt" aria-hidden="true"></i> 2024</span>
               </div>
               <h3 class="timeline__role">Automation Testing</h3>
               <span class="timeline__company">The Automation College</span>
@@ -406,10 +415,10 @@
           </div>
 
           <div class="timeline__item" data-aos="fade-up" data-aos-delay="160">
-            <div class="timeline__marker"><i class="uil uil-graduation-cap"></i></div>
+            <div class="timeline__marker"><i class="uil uil-graduation-cap" aria-hidden="true"></i></div>
             <div class="timeline__card">
               <div class="timeline__meta">
-                <span class="timeline__date"><i class="uil uil-calendar-alt"></i> 2004 – 2006</span>
+                <span class="timeline__date"><i class="uil uil-calendar-alt" aria-hidden="true"></i> 2004 – 2006</span>
               </div>
               <h3 class="timeline__role">Practical Engineer (Handesai), Electronics &amp; Computers</h3>
               <span class="timeline__company">Amal Petah Tikva</span>
@@ -444,28 +453,29 @@
       </div>
 
       <div class="portfolio__carousel" aria-roledescription="carousel" aria-label="QA and automation projects">
-      <div class="portfolio__grid" aria-live="polite">
-        <article class="project__case project__case--visual" id="project-qa-tool" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/smart-tv-tool-dark.webp" alt="Concept illustration of a Smart TV device management workspace" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/smart-tv-tool-light.webp" alt="Concept illustration of a Smart TV device management workspace" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">02 · Internal Tooling</span><h3>Smart TV QA Management Tool</h3><p>A focused desktop workspace for device setup, app installation, management, information, logs, and daily QA flows across LG webOS, Android TV, Samsung Tizen, and VIDAA.</p><div class="project__tags"><span>Tauri</span><span>Angular</span><span>Rust</span><span>ADB</span></div><a href="projects/freetv-qa-tool.html" class="project__cta">View project <i class="uil uil-arrow-up-right"></i></a></div>
+      <div class="portfolio__grid" aria-live="off">
+        <article class="project__case project__case--visual" id="project-qa-tool" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/smart-tv-tool-status-dark.webp?v=20260927d" alt="Smart TV management workspace showing LG webOS, Android TV, and Samsung Tizen as connected, with VIDAA planned" width="1536" height="1024" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/smart-tv-tool-status-light.webp?v=20260927d" alt="Smart TV management workspace showing LG webOS, Android TV, and Samsung Tizen as connected, with VIDAA planned" width="1536" height="1024" loading="lazy"></div><div class="project__body"><span class="project__number">02 · Internal Tooling</span><h3>Smart TV QA Management Tool</h3><p>A native desktop QA workspace for LG webOS, Android TV, and Samsung Tizen, covering device setup, package installation, app lifecycle, inspection, debugging, remote control, and stress testing. VIDAA is planned.</p><div class="project__tags"><span>Tauri</span><span>Angular</span><span>Rust</span><span>ADB / SDB</span></div><a href="projects/freetv-qa-tool.html" class="project__cta">View project <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
 
-        <article class="project__case project__case--visual" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/test-system-dark.webp" alt="Concept illustration of a test plan connected to web, mobile and TV devices" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/test-system-light.webp" alt="Concept illustration of a test plan connected to web, mobile and TV devices" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">04 · Manual QA</span><h3>Multi-Platform Test System</h3><p>1,000+ authored and maintained manual test cases covering web, mobile, Smart TV, Android TV, and Apple TV. The visible Smart TV suite is only one part of the complete coverage.</p><div class="project__tags"><span>Testomat.io</span><span>Regression</span><span>E2E</span><span>Cross-platform</span></div></div>
+        <article class="project__case project__case--visual" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/test-system-dark.webp" alt="Concept illustration of a test plan connected to web, mobile and TV devices" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/test-system-light.webp" alt="Concept illustration of a test plan connected to web, mobile and TV devices" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">04 · Manual QA</span><h3>Multi-Platform Test System</h3><p>1,000+ authored and maintained manual test cases covering web, mobile, Smart TV, Android TV, and Apple TV. The visible Smart TV suite is only one part of the complete coverage.</p><div class="project__tags"><span>Testomat.io</span><span>Regression</span><span>E2E</span><span>Cross-platform</span></div><a href="projects/multi-platform-test-system.html" class="project__cta">View project <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div>
         </article>
 
-        <article class="project__case project__case--visual" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/smart-tv-framework-dark.webp" alt="Concept illustration of remote navigation and automated Smart TV checks" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/smart-tv-framework-light.webp" alt="Concept illustration of remote navigation and automated Smart TV checks" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">05 · Automation</span><h3>Cross-Platform Smart TV Framework</h3><p>Python, pytest, and Appium architecture with shared test logic, platform-specific drivers and locators, remote-control navigation, UI assertions, API validation, and Allure reporting.</p><div class="project__tags"><span>Python</span><span>pytest</span><span>Appium</span><span>Allure</span></div></div></article>
+        <article class="project__case project__case--visual" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/smart-tv-framework-dark.webp" alt="Concept illustration of remote navigation and automated Smart TV checks" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/smart-tv-framework-light.webp" alt="Concept illustration of remote navigation and automated Smart TV checks" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">05 · Automation</span><h3>Cross-Platform Smart TV Framework</h3><p>Python, pytest, and Appium architecture with shared test logic, platform-specific drivers and locators, remote-control navigation, UI assertions, API validation, and Allure reporting.</p><div class="project__tags"><span>Python</span><span>pytest</span><span>Appium</span><span>Allure</span></div><a href="projects/cross-platform-smart-tv-framework.html" class="project__cta">View project <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div></article>
 
-        <article class="project__case project__case--visual" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/qa-agents-dark.webp" alt="Concept illustration of separate issue-report and platform-aware test-case writing agents" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/qa-agents-light.webp" alt="Concept illustration of separate issue-report and platform-aware test-case writing agents" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">06 · AI Agents</span><h3>QA Agents</h3><p>Two specialized AI agents: one turns tester notes into structured, Jira-ready bug reports; the other writes platform-aware regression test cases for Testomat.io across Smart TV, Apple TV, and Android TV.</p><div class="project__tags"><span>AI Agents</span><span>Jira</span><span>Testomat.io</span><span>Test Cases</span></div></div></article>
+        <article class="project__case project__case--visual" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/qa-agents-dark.webp" alt="Concept illustration of separate issue-report and platform-aware test-case writing agents" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/qa-agents-light.webp" alt="Concept illustration of separate issue-report and platform-aware test-case writing agents" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">06 · AI Agents</span><h3>QA Agents</h3><p>Two specialized AI agents: one turns tester notes into structured, Jira-ready bug reports; the other writes platform-aware regression test cases for Testomat.io across Smart TV, Apple TV, and Android TV.</p><div class="project__tags"><span>AI Agents</span><span>Jira</span><span>Testomat.io</span><span>Test Cases</span></div><a href="projects/qa-agents.html" class="project__cta">View project <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div></article>
 
-        <article class="project__case project__case--visual" id="project-qa-dashboard" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/qa-dashboard-dark.webp" alt="Concept illustration of platform issue triage and Jira release visibility" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/qa-dashboard-light.webp" alt="Concept illustration of platform issue triage and Jira release visibility" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">03 · Release Intelligence</span><h3>QA Dashboard</h3><p>A live Jira visibility layer organized by platform, severity, status, regressions, and blockers—helping QA leaders prioritize risk and make evidence-based release decisions.</p><div class="project__tags"><span>Jira</span><span>Cross-platform</span><span>Defect Analysis</span><span>Release Readiness</span></div></div></article>
+        <article class="project__case project__case--visual" id="project-qa-dashboard" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/qa-dashboard-dark.webp" alt="Concept illustration of platform issue triage and Jira release visibility" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/qa-dashboard-light.webp" alt="Concept illustration of platform issue triage and Jira release visibility" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">03 · Release Intelligence</span><h3>QA Dashboard</h3><p>A live Jira visibility layer organized by platform, severity, status, regressions, and blockers—helping QA leaders prioritize risk and make evidence-based release decisions.</p><div class="project__tags"><span>Jira</span><span>Cross-platform</span><span>Defect Analysis</span><span>Release Readiness</span></div><a href="projects/qa-dashboard.html" class="project__cta">View project <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div></article>
 
-        <article class="project__case project__case--visual" id="project-mobile-automation" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/mobile-automation/concept-v3.webp" alt="Concept illustration of overlapping iOS and Android phones with touch gestures and Python automation code" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/mobile-automation/concept-v3-light-v2.webp" alt="Concept illustration of overlapping iOS and Android phones with touch gestures and Python automation code" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">01 · Mobile Automation</span><h3>Mobile Automation Project</h3><p>A Python and Appium automation framework for Android testing, structured with pytest, page objects, reusable actions, and Allure reporting.</p><div class="project__tags"><span>Python</span><span>Appium</span><span>pytest</span><span>Allure</span></div><a href="projects/mobile-automation-project.html" class="project__cta">View project <i class="uil uil-arrow-up-right"></i></a></div></article>
+        <article class="project__case project__case--visual" id="project-mobile-automation" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/mobile-automation/concept-v3.webp" alt="Concept illustration of overlapping iOS and Android phones with touch gestures and Python automation code" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/mobile-automation/concept-v3-light-v2.webp" alt="Concept illustration of overlapping iOS and Android phones with touch gestures and Python automation code" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">01 · Mobile Automation</span><h3>Mobile Automation Project</h3><p>A Python and Appium automation framework for Android testing, structured with pytest, page objects, reusable actions, and Allure reporting.</p><div class="project__tags"><span>Python</span><span>Appium</span><span>pytest</span><span>Allure</span></div><a href="projects/mobile-automation-project.html" class="project__cta">View project <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div></article>
 
-        <article class="project__case project__case--visual" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/web-automation-dark.webp" alt="Concept illustration of a streaming website and Playwright test inspector" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/web-automation-light.webp" alt="Concept illustration of a streaming website and Playwright test inspector" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">07 · Web Automation</span><h3>Web Automation</h3><p>Playwright-based automation for a streaming website, covering web user journeys and supporting reliable regression validation alongside the wider cross-platform QA effort.</p><div class="project__tags"><span>Playwright</span><span>Web</span><span>Regression</span><span>E2E</span></div></div></article>
+        <article class="project__case project__case--visual" data-aos="fade-up"><div class="project__visual project__visual--art"><img class="project__art--dark" src="img/projects/illustrations/web-automation-dark.webp" alt="Concept illustration of a streaming website and Playwright test inspector" width="1200" height="800" loading="lazy"><img class="project__art--light" src="img/projects/illustrations/web-automation-light.webp" alt="Concept illustration of a streaming website and Playwright test inspector" width="1200" height="800" loading="lazy"></div><div class="project__body"><span class="project__number">07 · Web Automation</span><h3>Web Automation</h3><p>Playwright-based automation for a streaming website, covering web user journeys and supporting reliable regression validation alongside the wider cross-platform QA effort.</p><div class="project__tags"><span>Playwright</span><span>Web</span><span>Regression</span><span>E2E</span></div><a href="projects/web-automation.html" class="project__cta">View project <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div></article>
 
       </div>
       <div class="portfolio__controls">
-        <button class="portfolio__arrow" id="portfolio-prev" type="button" aria-label="Previous project"><i class="uil uil-arrow-left"></i></button>
+        <button class="portfolio__arrow portfolio__pause" id="portfolio-pause" type="button" aria-label="Pause project rotation"><i class="uil uil-pause" aria-hidden="true"></i></button>
+        <button class="portfolio__arrow" id="portfolio-prev" type="button" aria-label="Previous project"><i class="uil uil-arrow-left" aria-hidden="true"></i></button>
         <div class="portfolio__dots" id="portfolio-dots" aria-label="Choose a project"></div>
-        <button class="portfolio__arrow" id="portfolio-next" type="button" aria-label="Next project"><i class="uil uil-arrow-right"></i></button>
+        <button class="portfolio__arrow" id="portfolio-next" type="button" aria-label="Next project"><i class="uil uil-arrow-right" aria-hidden="true"></i></button>
       </div>
       </div>
     </div>
@@ -487,28 +497,28 @@
 
           <div class="contact__items">
             <a href="mailto:boris103@gmail.com" class="contact__item">
-              <div class="contact__item-icon"><i class="uil uil-envelope"></i></div>
+              <div class="contact__item-icon"><i class="uil uil-envelope" aria-hidden="true"></i></div>
               <div class="contact__item-text">
                 <span class="contact__item-label">Email</span>
                 <span class="contact__item-value">boris103@gmail.com</span>
               </div>
             </a>
             <a href="https://wa.me/972525927886?text=Hi%20Boris%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you." target="_blank" rel="noopener" class="contact__item" onclick="window.open(this.href, '_blank', 'noopener'); return false;">
-              <div class="contact__item-icon"><i class="uil uil-whatsapp"></i></div>
+              <div class="contact__item-icon"><i class="uil uil-whatsapp" aria-hidden="true"></i></div>
               <div class="contact__item-text">
                 <span class="contact__item-label">WhatsApp</span>
                 <span class="contact__item-value">Start a WhatsApp chat</span>
               </div>
             </a>
             <a href="https://www.linkedin.com/in/boris-sionov/" target="_blank" rel="noopener" class="contact__item">
-              <div class="contact__item-icon"><i class="uil uil-linkedin-alt"></i></div>
+              <div class="contact__item-icon"><i class="uil uil-linkedin-alt" aria-hidden="true"></i></div>
               <div class="contact__item-text">
                 <span class="contact__item-label">LinkedIn</span>
                 <span class="contact__item-value">Open LinkedIn profile</span>
               </div>
             </a>
             <a href="https://github.com/boris-sionov" target="_blank" rel="noopener" class="contact__item">
-              <div class="contact__item-icon"><i class="uil uil-github-alt"></i></div>
+              <div class="contact__item-icon"><i class="uil uil-github-alt" aria-hidden="true"></i></div>
               <div class="contact__item-text">
                 <span class="contact__item-label">GitHub</span>
                 <span class="contact__item-value">Open GitHub profile</span>
@@ -538,10 +548,10 @@
 
       <div class="footer__socials">
         <a href="https://www.linkedin.com/in/boris-sionov/" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <i class="uil uil-linkedin-alt"></i>
+          <i class="uil uil-linkedin-alt" aria-hidden="true"></i>
         </a>
         <a href="https://github.com/boris-sionov" target="_blank" rel="noopener" aria-label="GitHub">
-          <i class="uil uil-github-alt"></i>
+          <i class="uil uil-github-alt" aria-hidden="true"></i>
         </a>
       </div>
     </div>
@@ -550,10 +560,10 @@
 
   <!-- ==================== SCROLL TO TOP ==================== -->
   <button id="scroll-top" class="scroll-top" aria-label="Scroll to top">
-    <i class="uil uil-angle-up"></i>
+    <i class="uil uil-angle-up" aria-hidden="true"></i>
   </button>
 
   <!-- Main Script -->
-  <script src="js/script.js?v=20260917b"></script>
+  <script src="js/script.js?v=20261214c"></script>
 </body>
 </html>

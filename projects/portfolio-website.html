@@ -3,16 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070716">
   <title>Portfolio Website | Boris Sionov</title>
   <link rel="icon" type="image/svg+xml" href="../img/favicon.svg">
 
   <!-- Google Fonts -->
 
   <!-- Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="../css/style.css?v=20260920b">
+  <link rel="stylesheet" href="../css/style.css?v=20261214c">
 </head>
 <body class="project-page">
   <script>
@@ -25,11 +29,11 @@
       <a href="../index.html#home" class="nav__logo" aria-label="Boris Sionov, QA Lead and Automation Engineer, home"><span class="nav__name">Boris Sionov</span><span class="nav__role">QA Lead &amp; Automation Engineer</span></a>
       <div class="project-detail__nav-actions">
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
-          <i class="uil uil-sun theme-toggle__icon--light"></i>
-          <i class="uil uil-moon theme-toggle__icon--dark"></i>
+          <i class="uil uil-sun theme-toggle__icon--light" aria-hidden="true"></i>
+          <i class="uil uil-moon theme-toggle__icon--dark" aria-hidden="true"></i>
         </button>
         <a href="../index.html#portfolio" class="project-detail__back">
-          <i class="uil uil-arrow-left"></i>
+          <i class="uil uil-arrow-left" aria-hidden="true"></i>
           Back to Portfolio
         </a>
       </div>
@@ -52,17 +56,17 @@
           </p>
           <div class="project-detail__actions">
             <a href="https://github.com/boris-sionov" target="_blank" rel="noopener" class="btn btn--primary">
-              View on GitHub <i class="uil uil-github-alt"></i>
+              View on GitHub <i class="uil uil-github-alt" aria-hidden="true"></i>
             </a>
             <a href="../index.html#portfolio" class="btn btn--outline">
-              Back to Portfolio <i class="uil uil-arrow-left"></i>
+              Back to Portfolio <i class="uil uil-arrow-left" aria-hidden="true"></i>
             </a>
           </div>
         </div>
 
         <div class="project-video" aria-label="Portfolio Website demo video placeholder">
           <div class="project-video__frame">
-            <i class="uil uil-play-circle project-video__icon"></i>
+            <i class="uil uil-play-circle project-video__icon" aria-hidden="true"></i>
             <span class="project-video__label">Demo video coming soon</span>
             <p class="project-video__hint">A short walkthrough can be embedded here later.</p>
           </div>
@@ -138,6 +142,6 @@
       </div>
     </section>
   </main>
-  <script src="../js/script.js?v=20260909"></script>
+  <script src="../js/script.js?v=20261214c"></script>
 </body>
 </html>

@@ -3,8 +3,11 @@
   "projects": [
     {
       "project": "Smart TV QA Management Tool",
-      "dark": "smart-tv-tool-dark.webp",
-      "light": "smart-tv-tool-light.webp",
+      "dark": "smart-tv-tool-status-dark.webp",
+      "light": "smart-tv-tool-status-light.webp",
+      "sourceDark": "smart-tv-tool-dark.webp",
+      "sourceLight": "smart-tv-tool-light.webp",
+      "statusCorrectionPrompt": "Edit the existing Smart TV QA Tool illustration with surgical precision. Preserve the exact composition, dimensions, typography style, card positions, colors, device graphics, header, and every other element. Change only the Samsung Tizen platform card: replace Planned with Connected and use the same active indicator treatment as LG webOS and Android TV. Keep LG webOS, Android TV, and Samsung Tizen connected; keep VIDAA planned. Produce matching dark and light versions.",
       "darkPrompt": "Use the supplied image ONLY as a visual style reference. Create a NEW distinct conceptual illustration for the project below. Same premium 3D engineering illustration family: dark midnight #070716 backdrop, dimensional graphite devices, restrained violet rim light, cyan action signals, soft floor shadows, crisp sparse text. Landscape 3:2, all elements within 8 percent margins, readable at portfolio card size. Keep complexity lower than reference: no tiny decorative text, no slogans, no unsupported performance metrics, no real screenshot claims. Deliberate layered composition, beautiful professional art direction, not a website layout. Smart TV QA Management Tool. A dimensional desktop monitor showing a conceptual device management workspace with four platform rows labeled LG webOS, Android TV, Samsung Tizen, VIDAA. In front a small TV remote and floating panels labeled Install app, Device logs, Connect. Tiny illustrative terminal lines adb devices and install package. Footer Tauri / Angular / Rust / ADB. Emphasize managing devices, not test automation.",
       "lightPrompt": "Create the matching LIGHT THEME edition of this exact conceptual portfolio illustration. Preserve all composition, objects, device positions, text, labels and framing. Change ONLY colors, materials, lighting: muted gray-lavender background and floor #d9dbea, off-white UI panels and screens #f7f7fc, graphite-silver device frames, dark navy readable text, rich purple accents, dark teal connectors and action indicators. Strengthen soft offset shadows and overlapping-object shadows for good contrast; NOT washed-out white-on-white. Remove neon bloom, retain polished dimensional detail. Keep original content and logos; no added claims, numbers, objects or words. 3:2 landscape. Light mode, not dark screens on a white background. "
     },
