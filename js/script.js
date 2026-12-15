@@ -91,6 +91,33 @@ if (navToggle && navList) {
 const sections  = document.querySelectorAll('section[id]');
 const navLinks  = document.querySelectorAll('.nav__link');
 
+// One underline slides between the desktop nav links instead of switching on and off.
+let navIndicator = null;
+function moveNavIndicator() {
+  if (!navIndicator) return;
+  const active = navList.querySelector('.nav__link.active-link');
+  if (!active || !navList.offsetParent) return;
+  const list = navList.getBoundingClientRect();
+  const link = active.getBoundingClientRect();
+  if (!link.width) return;
+  navIndicator.style.setProperty('--x', `${link.left - list.left}px`);
+  navIndicator.style.setProperty('--w', `${link.width}px`);
+  navIndicator.style.setProperty('--y', `${link.bottom - list.top - 2}px`);
+  // Enable the slide only after the first placement so it does not fly in from 0.
+  requestAnimationFrame(() => navIndicator.classList.add('is-ready'));
+}
+if (navList && navLinks.length) {
+  navIndicator = document.createElement('span');
+  navIndicator.className = 'nav__indicator';
+  navIndicator.setAttribute('aria-hidden', 'true');
+  navList.append(navIndicator);
+  navList.classList.add('has-indicator');
+  window.addEventListener('resize', moveNavIndicator);
+  window.addEventListener('load', moveNavIndicator);
+  document.fonts?.ready.then(moveNavIndicator);
+  moveNavIndicator();
+}
+
 if (sections.length && navLinks.length) {
   const sectionObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -102,6 +129,7 @@ if (sections.length && navLinks.length) {
           if (active) link.setAttribute('aria-current', 'true');
           else link.removeAttribute('aria-current');
         });
+        moveNavIndicator();
       }
     });
   }, { rootMargin: '-40% 0px -55% 0px' });
@@ -290,3 +318,48 @@ if (heroRole && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
 
   setTimeout(typeRole, 1700);
 }
+
+// ── 8. SECTION REVEAL ──────────────────────────────────────
+// Headings and content blocks rise into place once as they scroll into view.
+// Skipped for reduced motion; if anything fails, content simply stays visible.
+if (document.getElementById('home') && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const revealTargets = document.querySelectorAll(
+    '.section__header, .about__method, .about__content, .skill__card, .timeline__item, .service__strip, .portfolio__carousel, .contact__intro, .contact__item'
+  );
+
+  const revealObserver = new IntersectionObserver(entries => {
+    let order = 0;
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      revealObserver.unobserve(el);
+      const delay = Math.min(order++, 5) * 70;
+      el.style.setProperty('--rd', `${delay}ms`);
+      el.classList.add('is-in');
+      // Hand the element back to its own hover/transition styles once it has arrived.
+      setTimeout(() => {
+        el.removeAttribute('data-reveal');
+        el.classList.remove('is-in');
+        el.style.removeProperty('--rd');
+      }, 700 + delay);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+
+  revealTargets.forEach(el => {
+    el.setAttribute('data-reveal', '');
+    revealObserver.observe(el);
+  });
+}
+
+// ── 9. SHARED-ELEMENT PAGE TRANSITION ──────────────────────
+// When a project link is followed, name the active slide's artwork so the browser
+// can morph it into the case-study hero (see @view-transition in style.css).
+window.addEventListener('pageswap', event => {
+  if (!event.viewTransition || !event.activation?.entry) return;
+  const destination = new URL(event.activation.entry.url).pathname;
+  const slide = [...document.querySelectorAll('.project__case')].find(card => {
+    const link = card.querySelector('.project__cta');
+    return link && new URL(link.href).pathname === destination;
+  });
+  slide?.querySelector('.project__visual--art')?.style.setProperty('view-transition-name', 'project-art');
+});

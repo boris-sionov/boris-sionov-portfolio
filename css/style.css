@@ -420,3 +420,25 @@ body.light-mode{--bg:#f7f7fc;--soft:#eeeef8;--card:#fff;--hover:#f3f1ff;--text:#
 .case-architecture__flow li,.case-architecture__lane li{overflow-wrap:break-word}
 @media(min-width:761px){.case-architecture__flow li{padding-inline:14px}}
 @media(max-width:1100px){.case-row{grid-template-columns:1fr;gap:24px}}
+
+/* Motion: section reveal, sliding nav indicator, page transitions */
+@media(min-width:961px){.nav__list{position:relative}.nav__indicator{position:absolute;left:0;top:0;height:2px;width:var(--w,0);transform:translate(var(--x,0),var(--y,0));border-radius:2px;background:var(--cyan);opacity:0;pointer-events:none}.nav__indicator.is-ready{opacity:1;transition:transform .35s cubic-bezier(.22,.61,.36,1),width .35s cubic-bezier(.22,.61,.36,1)}.nav__list.has-indicator .nav__link.active-link{border-bottom-color:transparent}}
+@media(max-width:960px){.nav__indicator{display:none}}
+[data-reveal]{opacity:0;transform:translateY(14px);transition:none}
+[data-reveal].is-in{opacity:1;transform:none;transition:opacity .55s cubic-bezier(.22,.61,.36,1) var(--rd,0s),transform .55s cubic-bezier(.22,.61,.36,1) var(--rd,0s)}
+@media print{[data-reveal]{opacity:1!important;transform:none!important}}
+@media(prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}
+::view-transition-old(root){animation:vtOut .2s ease both}
+::view-transition-new(root){animation:vtIn .35s cubic-bezier(.22,.61,.36,1) both}
+@keyframes vtOut{to{opacity:0}}
+@keyframes vtIn{from{opacity:0;transform:translateY(10px)}}
+.case-art:has(.project__visual--art) .project__visual--art{view-transition-name:project-art}
+::view-transition-group(project-art){animation-duration:.55s;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
+::view-transition-old(project-art),::view-transition-new(project-art){height:100%;object-fit:cover}
+::view-transition-old(project-art):only-child{animation:vtOut .2s ease both}
+.portfolio__arrow[hidden]{display:none}
+/* Tablet nav: six links plus the logo need about 850px, so use the menu button up to 960px */
+@media(min-width:761px) and (max-width:960px){.nav__toggle{display:grid}.nav__list{position:fixed;inset:76px 0 auto;display:grid;gap:0;padding:12px 24px 24px;background:var(--bg);border-bottom:1px solid var(--line);transform:translateY(-130%);opacity:0;visibility:hidden;transition:.25s}.nav__list.open{transform:none;opacity:1;visibility:visible}.nav__link{display:block;padding:14px;font-size:.9rem}.nav__link.active-link{border-bottom-color:transparent;box-shadow:inset 3px 0 var(--cyan)}}
+/* Carousel controls: never squash the round buttons; on phones the dots take their own row */
+.portfolio__arrow{flex:none}
+@media(max-width:560px){.portfolio__controls{flex-wrap:wrap;row-gap:8px}.portfolio__dots{order:-1;flex:0 0 100%;justify-content:center}}
