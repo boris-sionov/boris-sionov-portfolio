@@ -21,7 +21,7 @@ Open `http://localhost:4001`.
 - `img/projects/illustrations/` contains the current project artwork and saved generation prompts.
 - `PRODUCT.md` and `DESIGN.md` are the local product and visual source of truth. Read them before changing content or visual direction.
 
-Only Unicons and Google Fonts are loaded externally. Legacy CSS and JavaScript libraries in the repository are not part of the active site.
+Only Unicons, Google Fonts, and the GoatCounter visit counter (`index.html` only, account `borissionov`) are loaded externally. Legacy CSS and JavaScript libraries in the repository are not part of the active site.
 
 ## Current implementation
 
