@@ -175,10 +175,12 @@ if (scrollTopBtn) {
 const projectGrid = document.querySelector('.portfolio__grid');
 const mobileAutomationProject = document.getElementById('project-mobile-automation');
 const qaToolProject = document.getElementById('project-qa-tool');
+const tvBenchProject = document.getElementById('project-tv-bench');
 const qaDashboardProject = document.getElementById('project-qa-dashboard');
-if (projectGrid && mobileAutomationProject && qaToolProject && qaDashboardProject) {
+if (projectGrid && mobileAutomationProject && tvBenchProject && qaToolProject && qaDashboardProject) {
   projectGrid.prepend(mobileAutomationProject);
-  mobileAutomationProject.after(qaToolProject);
+  mobileAutomationProject.after(tvBenchProject);
+  tvBenchProject.after(qaToolProject);
   qaToolProject.after(qaDashboardProject);
 }
 const projectSlides = [...document.querySelectorAll('.project__case')];

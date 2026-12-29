@@ -54,15 +54,16 @@ Only Unicons, Google Fonts, and the GoatCounter visit counter (`index.html` only
 The runtime order is intentional:
 
 1. Mobile Automation Project
-2. Smart TV QA Management Tool
-3. QA Dashboard
-4. Multi-Platform Test System
+2. TV Bench
+3. Smart TV QA Management Tool
+4. QA Dashboard
 5. Cross-Platform Smart TV Framework
 6. QA Agents
 7. Web Automation
 
 Current visual/content decisions:
 
+- TV Bench uses its video thumbnail (`img/projects/tv-bench/thumbnail.webp`) as artwork in both themes until dark and light illustrations are made. The card artwork links to the YouTube video; the case-study page embeds it.
 - Mobile Automation shows overlapping iOS and Android phones, mobile gestures, and several code snippets.
 - QA Dashboard uses a purpose-built release and platform visibility illustration.
 - QA Agents describes two specialized agents: a Jira-ready issue generator and a platform-aware Testomat.io test-suite agent.
