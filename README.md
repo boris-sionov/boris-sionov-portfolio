@@ -1,15 +1,15 @@
-# Boris Sionov — QA Lead & Automation Engineer
+# Boris Sionov — Senior QA Engineer
 
 Personal portfolio presenting my experience in end-to-end product quality, test automation, cross-platform testing, internal QA tooling, and release readiness.
 
-The site highlights more than 10 years of experience across web, mobile, Smart TV, embedded systems, and hardware-software products.
+The site highlights about 9 years of QA experience, after 5 years in system integration, across web, mobile, Smart TV, embedded systems, and hardware-software products.
 
 ## Portfolio highlights
 
 - Mobile automation with Python, Appium, pytest, page objects, and Allure
-- Smart TV QA tooling for LG webOS, Android TV, Samsung Tizen, and VIDAA
+- Smart TV QA tooling for LG webOS, Android TV, and Samsung Tizen (VIDAA planned)
 - Cross-platform automation architecture with shared test logic
-- Thousands of manual test cases across Smart TV, Apple TV, Android TV, mobile, and web
+- Manual test suites across Smart TV, Apple TV, Android TV, mobile, and web
 - Jira-based QA dashboard for defect analysis and release decisions
 - Playwright automation for web regression coverage
 - AI-assisted workflows for test design and bug reporting

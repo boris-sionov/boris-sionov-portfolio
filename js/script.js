@@ -273,13 +273,9 @@ const heroRole = document.getElementById('hero-role');
 
 if (heroRole && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const roles = [
-    'QA Lead',
+    'Test Automation Engineer',
     'AI-Assisted QA Builder',
-    'Automation Engineer',
-    'Cross-Platform QA Specialist',
-    'CTV & OTT Quality Expert',
-    'System Integration Engineer',
-    'Father'
+    'Cross-Platform QA Specialist'
   ];
   let roleIndex = 0;
   let characterIndex = roles[0].length;

@@ -17,18 +17,18 @@
 <script>if(localStorage.getItem('theme')==='light')document.body.classList.add('light-mode');</script>
 <a class="case-skip" href="#main">Skip to project</a>
 <header class="project-detail__header"><nav class="nav container" aria-label="Main navigation">
-<a href="../index.html#home" class="nav__logo" aria-label="Boris Sionov, home"><span class="nav__name">Boris Sionov</span><span class="nav__role">QA Lead &amp; Automation Engineer</span></a>
+<a href="../index.html#home" class="nav__logo" aria-label="Boris Sionov, home"><span class="nav__name">Boris Sionov</span><span class="nav__role">Senior QA Engineer</span></a>
 <div class="project-detail__nav-actions"><button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode"><i class="uil uil-sun theme-toggle__icon--light" aria-hidden="true"></i><i class="uil uil-moon theme-toggle__icon--dark" aria-hidden="true"></i></button><a class="project-detail__back" href="../index.html#portfolio">← All projects</a></div>
 </nav></header>
 <main id="main">
 <section class="case-hero container" aria-labelledby="project-title"><div>
 <p class="case-kicker">Project 02 / 07 · Internal tooling</p><h1 id="project-title">Smart TV QA Management Tool</h1><p class="case-lead">One native desktop workspace for LG webOS, Android TV, and Samsung Tizen QA.</p>
-<div class="project-detail__tags"><span>Tauri 2</span><span>Angular 18</span><span>Rust</span><span>TypeScript</span><span>ADB</span><span>SDB</span><span>Luna API</span></div><div class="project-detail__actions"><a class="btn btn--primary" href="https://github.com/boris-sionov/smart-tv-qa-tool">View repository <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div>
+<div class="project-detail__tags"><span>Tauri 2</span><span>Angular 18</span><span>Rust</span><span>TypeScript</span><span>ADB</span><span>SDB</span><span>Luna API</span></div><div class="project-detail__actions"><a class="btn btn--primary" href="https://github.com/boris-sionov/qa-tool">View repository <i class="uil uil-arrow-up-right" aria-hidden="true"></i></a></div>
 </div><figure class="case-art"><div class="project-video"><iframe src="https://www.youtube-nocookie.com/embed/uYnDg0J6vs0?rel=0&amp;cc_load_policy=1" title="Smart TV QA Management Tool walkthrough" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></figure></section>
 <nav class="case-nav" aria-label="On this page"><div class="container"><a href="#overview">Overview</a><a href="#contribution">My contribution</a><a href="#architecture">Architecture</a><a href="#daily-work">Daily workflow</a><a href="#capabilities">Capabilities</a><a href="#coverage">Platforms</a></div></nav>
 <div class="container case-content">
 <section class="case-row" id="overview"><div><h2>Why this project exists</h2></div><p>Smart TV QA normally means switching between platform CLIs, device stores, signing tools, terminals, debuggers, and remote controls. I built one native desktop application that brings the repeated workflows for LG webOS, Android TV, and Samsung Tizen into a single platform-aware workspace.</p></section>
-<section class="case-row" id="contribution"><div><h2>What I built</h2></div><p>I unified three different platform paths behind an Angular 18 interface and a Tauri 2 / Rust backend. I extended the open-source webOS Dev Manager foundation for LG, rebuilt the workflows from an internal Python Android QA tool in Angular and Rust, and implemented Samsung Tizen support around SDB, the Tizen CLI, signed WGT packaging, certificate handling, remote control, inspection, and stress testing.</p></section>
+<section class="case-row" id="contribution"><div><h2>What I built</h2></div><p>I unified three different platform paths behind an Angular 18 interface and a Tauri 2 / Rust backend. I extended the open-source webOS Dev Manager foundation for LG, rebuilt the workflows from an internal Python Android QA tool in Angular and Rust, and implemented Samsung Tizen support around SDB, the Tizen CLI, signed WGT packaging, certificate handling, remote control, inspection, and stress testing. I built it with AI-assisted development (Claude Code, Codex).</p></section>
 <section class="case-row" id="architecture"><div><h2>How the tool is structured</h2></div><figure class="case-stack">
 <ol class="case-stack__layers">
 <li><span class="case-stack__node" aria-hidden="true">1</span><div class="case-stack__card"><span class="case-kicker">Interface</span><strong>Angular 18 workspace</strong><p>Select a platform, saved device, application, and QA operation.</p><span class="case-stack__tech">Angular · TS</span></div></li>
@@ -50,5 +50,5 @@
 <section class="case-row" id="value"><div><h2>Why it matters for QA</h2></div><p>The tool turns fragile, platform-specific command sequences into visible and repeatable QA workflows. It reduces setup and signing mistakes, keeps device and application context close to the investigation, and makes the same daily lifecycle work accessible across three very different Smart TV platforms. VIDAA remains clearly separated as future work.</p></section>
 </div>
 <footer class="case-footer container"><a href="../index.html#portfolio">← Back to portfolio</a><a class="case-footer__contact" href="../index.html#contact">Discuss this project</a><a href="qa-dashboard.html"><span class="case-kicker">Next project</span><strong>QA Dashboard →</strong></a></footer>
-</main><script src="../js/script.js?v=20261215c"></script>
+</main><script src="../js/script.js?v=20261229a"></script>
 </body></html>

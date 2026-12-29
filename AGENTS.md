@@ -2,7 +2,7 @@
 
 ## Project
 
-Boris Sionov's personal portfolio for senior QA, QA leadership, and automation roles. It is a static site with no framework, package manager, build step, test runner, or linter.
+Boris Sionov's personal portfolio for senior QA and automation roles. It is a static site with no framework, package manager, build step, test runner, or linter.
 
 Run it locally with:
 
@@ -39,10 +39,10 @@ Only Unicons and Google Fonts are loaded externally. Legacy CSS and JavaScript l
 
 - The hero uses the optimized `img/boris-sionov.webp` portrait.
 - The About section has four stats:
-  - `10+ Years Experience`
-  - `4+ Automation & Manual QA Projects`
-  - `3+ AI-Assisted QA Projects`
-  - `Founded QA / From Zero, IDF Reserve`
+  - `9 Years in QA`
+  - `5 Years in System Integration`
+  - `7 Platforms Tested`
+  - `QA Manager / IDF Reserve`
 - Mobile Experience and Education timeline entries use icon badges.
 - Desktop project cards use a uniform 480px carousel height and show Overview, tags, and an optional CTA.
 - Mobile project cards are ordered as text, image, tags, and CTA, with corrected dividers and spacing.
@@ -94,4 +94,4 @@ There are no automated tests. After a change:
 
 - `.impeccable/` stores design-tool state and is not served.
 - `.history/` contains editor backups and is not a source of truth.
-- Full CV source: `/Users/borissionov/Privet/CV optimize/Boris_Sionov_QA_Lead_Automation_AI.docx`.
+- Facts about experience come from Boris. Old CV files hold outdated claims; do not copy from them.
