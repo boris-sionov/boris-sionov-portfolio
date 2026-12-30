@@ -21,7 +21,7 @@ Open `http://localhost:4001`.
 - `img/projects/illustrations/` contains the current project artwork and saved generation prompts.
 - `PRODUCT.md` and `DESIGN.md` are the local product and visual source of truth. Read them before changing content or visual direction.
 
-Only Unicons, Google Fonts, and the GoatCounter visit counter (`index.html` only, account `borissionov`) are loaded externally. Legacy CSS and JavaScript libraries in the repository are not part of the active site.
+Only Unicons, Google Fonts, and the GoatCounter visit counter (`index.html` only, account `borissionov`) are loaded externally.
 
 ## Current implementation
 
@@ -63,7 +63,7 @@ The runtime order is intentional:
 
 Current visual/content decisions:
 
-- TV Bench uses its video thumbnail (`img/projects/tv-bench/thumbnail.webp`) as artwork in both themes until dark and light illustrations are made. The card artwork links to the YouTube video; the case-study page embeds it.
+- TV Bench has dark and light artwork in `img/projects/illustrations/tv-bench-*.webp`. The card artwork links to the YouTube video; the case-study page embeds it.
 - Mobile Automation shows overlapping iOS and Android phones, mobile gestures, and several code snippets.
 - QA Dashboard uses a purpose-built release and platform visibility illustration.
 - QA Agents describes two specialized agents: a Jira-ready issue generator and a platform-aware Testomat.io test-suite agent.
@@ -76,7 +76,7 @@ Current visual/content decisions:
 - Preserve factual content and direct contact links. Do not invent screenshots, metrics, testimonials, integrations, or confidential artifacts.
 - Keep the site dependency-free unless a real requirement justifies a dependency.
 - `style.css` is intentionally one stylesheet. Edit the relevant section in place rather than splitting it into component files.
-- Do not reconnect the unused AOS, Typewriter.js, jQuery, Bootstrap, or Argon files. Existing `data-aos` attributes are inert legacy markup.
+- Do not add AOS, Typewriter.js, jQuery, or Bootstrap back. Existing `data-aos` attributes are inert legacy markup.
 - Bump the `?v=YYYYMMDDx` query string in every affected HTML file after editing `style.css` or `script.js`.
 - Preserve keyboard access, visible focus, contrast, reduced-motion support, semantic HTML, and responsive readability.
 - Keep image `alt`, `width`, `height`, and `loading` attributes accurate.
