@@ -60,7 +60,7 @@ This was a portfolio presentation/content review, not an audit of all source fil
 7. **Outcome and current limits:** documented outcomes; qualitative value when measurements are unavailable. Avoid invented savings or defect reductions.
 8. **Evidence and navigation:** available screenshots, report samples, repository links, optional demo, back to portfolio, and optionally the next project.
 
-Use shared structure with project-specific content. A manual test system needs coverage and traceability; a desktop tool needs its operating workflow; an automation framework needs layers and execution; an agent needs inputs, outputs, and review.
+Use shared structure with project-specific content. A desktop tool needs its operating workflow; an automation framework needs layers and execution; an agent needs inputs, outputs, and review.
 
 No empty video player or public 'coming soon' panel. Preserve existing demos. A later video can be added in an optional Demo section with a poster, controls, accessible title, captions where appropriate, and a Watch demo link. Text must explain the project independently.
 
@@ -68,15 +68,15 @@ No empty video player or public 'coming soon' panel. Preserve existing demos. A 
 
 | Project | Main story | Evidence to use or collect | Facts to verify before expanding copy |
 | --- | --- | --- | --- |
-| Mobile Automation Project | How reusable Python/Appium layers turn Android user flows into maintainable tests | Existing repository and video; real test/report sample when available | Keep Android scope explicit; the iOS concept artwork does not prove iOS support |
+| Mobile Automation Project | How reusable Python/Appium layers turn Android user flows into maintainable tests | Existing repository and video; real test/report sample when available | Keep Android scope explicit; do not imply iOS support |
+| TV Bench | Running TV apps on a computer to map screens and export Python Page Object locators | Existing YouTube video and documented workflow | Keep it clear that TV Bench is a simulator and does not replace testing on real TVs |
 | Smart TV QA Management Tool | A cross-platform desktop workspace for device, package, app-lifecycle, inspection, debugging, remote-control, and stress-test workflows | Public repository, existing demo, and source-verified architecture | Source review confirms LG webOS, Android TV, and Samsung Tizen are implemented. VIDAA is planned after MQTT-over-TLS research. Preserve freetv-qa-tool.html. |
 | QA Dashboard | Turning platform-specific Jira issues into release-risk visibility | Shareable dashboard screenshot or documented configuration/workflow | Exact implementation, data-refresh behavior, Boris's contribution, and supported filters |
-| Multi-Platform Test System | Organizing and maintaining repeatable manual coverage across web, mobile, and TV | Existing Testomat.io screenshots; selected shareable test-case example | Use consistent, verified case count; identify screenshots as a subset, not full coverage |
 | Cross-Platform Smart TV Framework | Shared test intent with platform-specific interaction layers | Verified architecture diagram; sample test and Allure result if available | Which platforms/scenarios run today; API validation details; actual execution and reporting workflow |
 | QA Agents | Two distinct assistants for Jira-ready issues and platform-aware Testomat.io cases | Sanitized real input/output pairs after review | How inputs are supplied, how Boris reviews results, and whether outputs are copied/exported or integrated directly |
 | Web Automation | Playwright checks for confirmed streaming-site user journeys | Real test excerpt, report, or shareable execution screenshot | Actual covered journeys, framework structure, browsers, execution method, and any CI integration |
 
-The Portfolio Website case-study route can remain outside the seven featured projects. This research does not add an eighth carousel item.
+The Portfolio Website case-study route was removed. This research does not add an eighth carousel item.
 
 ## Implementation sequence
 

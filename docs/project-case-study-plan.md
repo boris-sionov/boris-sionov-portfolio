@@ -90,7 +90,15 @@ Show the automation path:
 
 Show Allure reporting as the execution output. The diagram must describe the implemented Android framework and must not imply completed iOS support.
 
-#### 2. Smart TV QA Management Tool
+#### 2. TV Bench
+
+Show the desktop workbench flow:
+
+`TV app on the computer -> mapped screen elements -> graded locators -> Python Page Object export -> confirmation on a real TV`
+
+VIDAA, LG webOS, and Samsung Tizen run as web apps; Android TV runs through the Android emulator. The page must state that TV Bench is a simulator, not a real TV.
+
+#### 3. Smart TV QA Management Tool
 
 Show the desktop tool layers:
 
@@ -100,21 +108,13 @@ LG webOS, Android TV, and Samsung Tizen will be labeled as supported today. The 
 
 The Samsung path should also surface the implemented signed-WGT workflow: package rebuilding, environment/version artwork, DUID-aware certificate matching, signing, installation, CDP inspection, remote control, and stress testing.
 
-#### 3. QA Dashboard
+#### 4. QA Dashboard
 
 Show the information flow:
 
 `Jira issues -> normalized issue fields -> platform / severity / status / regression / blocker views -> QA triage -> release-readiness discussion`
 
 This is an information architecture diagram, not a claim about a custom backend or Jira integration that has not been documented.
-
-#### 4. Multi-Platform Test System
-
-Show the test-management model:
-
-`Product areas and platforms -> Testomat.io suites -> maintained test cases -> regression execution -> findings and coverage maintenance`
-
-The visual should communicate that the visible Smart TV suite is one part of more than 1,000 maintained cases across web, mobile, Smart TV, Android TV, and Apple TV.
 
 #### 5. Cross-Platform Smart TV Framework
 
@@ -146,9 +146,9 @@ Keep browser, CI, and reporting details generic until the exact implementation i
 | Project | Public repository | Current evidence |
 | --- | --- | --- |
 | Mobile Automation Project | Yes | GitHub repository and YouTube demo |
-| Smart TV QA Management Tool | Yes | GitHub repository and local demo video |
+| TV Bench | No public link | YouTube video and documented workflow |
+| Smart TV QA Management Tool | Yes | GitHub repository and YouTube video |
 | QA Dashboard | No public link planned | Architecture and documented workflow |
-| Multi-Platform Test System | No public link planned | Real Testomat.io screenshots and architecture |
 | Cross-Platform Smart TV Framework | No public link planned | Architecture and documented capabilities |
 | QA Agents | No public link planned | Architecture and documented workflows |
 | Web Automation | No public link planned | Architecture and documented scope |
@@ -190,7 +190,7 @@ Unknown details should be omitted or marked for later confirmation. They should 
 
 - Keep the existing mobile automation video and public repository.
 - Keep the Smart TV QA Management Tool video and public repository.
-- Move the Testomat.io screenshots into the Multi-Platform Test System case study.
+- Keep the TV Bench video on its case-study page.
 - Use the existing project concept artwork as supporting hero imagery.
 - Leave demo and repository actions out when no public artifact exists.
 

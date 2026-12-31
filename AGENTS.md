@@ -64,7 +64,7 @@ The runtime order is intentional:
 Current visual/content decisions:
 
 - TV Bench has dark and light artwork in `img/projects/illustrations/tv-bench-*.webp`. The card artwork links to the YouTube video; the case-study page embeds it.
-- Mobile Automation shows overlapping iOS and Android phones, mobile gestures, and several code snippets.
+- Mobile Automation shows two overlapping Android phones (the framework is Android only; do not show iOS), mobile gestures, and several code snippets.
 - QA Dashboard uses a purpose-built release and platform visibility illustration.
 - QA Agents describes two specialized agents: a Jira-ready issue generator and a platform-aware Testomat.io test-suite agent.
 - The project titles are `QA Agents` and `Web Automation`; do not add the employer name to these project names or their artwork.
