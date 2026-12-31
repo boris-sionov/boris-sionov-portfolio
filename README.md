@@ -20,6 +20,10 @@ The site highlights about 9 years of QA experience, after 5 years in system inte
 
 An Android automation framework built with Python, Appium, pytest, reusable actions, page objects, and Allure reporting.
 
+### TV Bench
+
+A desktop workbench that runs VIDAA, LG webOS, Samsung Tizen, and Android TV apps on a computer, maps every element on a screen, and turns the selected ones into Python Page Object locators.
+
 ### Smart TV QA Management Tool
 
 A desktop workspace for configuring devices, installing and managing applications, reviewing device information, and supporting daily QA workflows across multiple Smart TV platforms.
@@ -44,10 +48,10 @@ The portfolio is intentionally static and requires no framework or build process
 From the project directory, start any static web server. For example:
 
 ```bash
-python3 -m http.server 4000
+python3 -m http.server 4001
 ```
 
-Then open [http://localhost:4000](http://localhost:4000).
+Then open [http://localhost:4001](http://localhost:4001).
 
 ## Project structure
 

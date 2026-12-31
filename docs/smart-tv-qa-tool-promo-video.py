@@ -418,7 +418,7 @@ def s_outro(fr, t, dur):
     for i, r in enumerate(row):
         k = ease((t - .45 - i * .1) / .5)
         put(fr, r, x, 540 + (1 - k) * 20, min(k, a_out)); x += r.width + 14
-    el(text("Boris Sionov  ·  QA Lead & Automation Engineer", 32, TEXT, "demi"), 700, .9)
+    el(text("Boris Sionov  ·  Senior QA Engineer", 32, TEXT, "demi"), 700, .9)
 
 # ---------- assets ----------
 ART_IMG = Image.open(ART).convert("RGBA").resize((900, 600), Image.LANCZOS)
